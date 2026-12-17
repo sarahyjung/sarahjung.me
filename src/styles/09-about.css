@@ -1,0 +1,18 @@
+/* About page: the "HI THERE!" receipt */
+.about { padding: 56px var(--gutter) 120px; }
+.about-receipt {
+  max-width: 672px;
+  padding: 56px clamp(22px, 6vw, 56px) 72px;
+  background-color: var(--color-paper);
+  background-image: linear-gradient(rgba(248, 245, 234, 0.12), rgba(248, 245, 234, 0.12)), url("/assets/images/textures/crumpled-paper.jpg");
+  background-size: auto, 606px auto;
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.about-receipt strong, .about-receipt__name { font-weight: 700; }
+.about-receipt__rule { white-space: nowrap; overflow: hidden; margin: 18px 0; }
+.about-receipt__section + .about-receipt__section { margin-top: 1.5em; }
+@media (max-width: 560px) { .about-receipt { font-size: 14px; } }

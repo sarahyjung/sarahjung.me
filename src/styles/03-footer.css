@@ -1,0 +1,29 @@
+/* "Thanks for stopping by!" footer */
+.site-footer {
+  position: relative;
+  z-index: 2; /* sits above the homepage cursor glow, like the original */
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 48px 40px;
+  min-height: 321px;
+  padding: 90px var(--gutter) 72px;
+  background: var(--color-black);
+}
+.site-footer__heading { font-size: 28px; font-weight: 600; line-height: 1.2; }
+.site-footer__subheading { margin-top: 14px; font-size: 21px; font-weight: 500; color: var(--color-footer-sub); }
+.site-footer__copyright { margin-top: 44px; font-size: 16px; }
+
+.site-footer__columns { display: flex; gap: clamp(40px, 7vw, 96px); flex-shrink: 0; }
+.site-footer__label { font-size: 19px; color: var(--color-footer-label); margin-bottom: 22px; }
+.site-footer__column li { font-size: 18px; line-height: 33px; }
+.site-footer__link { color: var(--color-footer-link); }
+
+@media (min-width: 1340px) {
+  .site-footer__heading { white-space: nowrap; }
+}
+@media (max-width: 900px) {
+  .site-footer { flex-direction: column; padding-top: 64px; }
+  .site-footer__heading { font-size: 24px; }
+  .site-footer__subheading { font-size: 18px; }
+}
