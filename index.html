@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Intel+One+Mono:wght@400;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Sarah Jung — Designer + Technologist</title>
+    <meta name="description" content="Sarah Jung designs and builds playful, thoughtful experiences across digital interfaces, creative code, and physical interactions. CS + Design at Carnegie Mellon University.">
+</head>
+<body data-page="home">
+    <canvas class="cursor-glow" data-cursor-glow data-brush-size="280" data-intensity="0.24" data-fade-speed="0.94" aria-hidden="true"></canvas>
+
+    <div data-site-header></div>
+
+    <main class="home">
+        <!-- LEFT: intro -->
+        <section class="hero">
+            <h1 class="typing" data-typing data-speed="90">Hi, I'm Sarah.</h1>
+            <p class="hero__intro">
+                I design and build playful, thoughtful experiences across digital interfaces, creative code, and physical interactions.
+            </p>
+            <p class="hero__school">CS + DESIGN @ CARNEGIE MELLON UNIVERSITY</p>
+            <a class="btn" href="work.html">VIEW SELECTED WORK <span aria-hidden="true">→</span></a>
+        </section>
+
+        <!-- RIGHT: receipt printer -->
+        <section class="receipt" data-receipt data-phase="printing" aria-label="Site menu receipt">
+            <!-- Crumple filter: warps the whole paper (letters included) -->
+            <svg class="receipt__filters" aria-hidden="true">
+                <filter id="crumple-filter" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
+                    <feTurbulence data-turbulence type="fractalNoise" baseFrequency="0.012 0.026" numOctaves="3" seed="7" result="wrinkles" />
+                    <feDisplacementMap data-displacement in="SourceGraphic" in2="wrinkles" scale="0" xChannelSelector="R" yChannelSelector="G" />
+                </filter>
+            </svg>
+
+            <div class="printer">
+                <div class="printer__brand">SARAH JUNG DESIGN</div>
+                <div class="printer__status" data-status>PRINTING...</div>
+                <div class="printer__light"></div>
+                <div class="printer__slot"><span></span></div>
+            </div>
+
+            <div class="receipt__area">
+                <div class="paper" data-paper>
+                    <div class="paper__overlay"></div>
+                    <div class="paper__folds"></div>
+                    <div class="paper__content">
+                        <div class="r-top">EST. 2008 / PITTSBURGH, PA</div>
+                        <h2 class="r-name">SARAH JUNG</h2>
+                        <div class="r-divider"></div>
+                        <div class="r-row"><span>RECEIPT #0001</span><span data-date></span></div>
+                        <div class="r-divider"></div>
+                        <div class="r-section">EXPLORE THE STUDIO</div>
+
+                        <!-- Each line on the receipt links to a page -->
+                        <a class="r-item" href="work.html">
+                            <span class="r-item__num">01</span>
+                            <span class="r-item__info">
+                                <span class="r-item__title" style="display:block">WORK</span>
+                                <span class="r-item__cat" style="display:block">DESIGN / INTERFACES / VISUAL COMMUNICATION</span>
+                            </span>
+                            <span class="r-item__view">VIEW →</span>
+                        </a>
+                        <a class="r-item" href="play.html">
+                            <span class="r-item__num">02</span>
+                            <span class="r-item__info">
+                                <span class="r-item__title" style="display:block">PLAY</span>
+                                <span class="r-item__cat" style="display:block">CREATIVE CODING / ART / EXPERIMENTS</span>
+                            </span>
+                            <span class="r-item__view">VIEW →</span>
+                        </a>
+                        <a class="r-item" href="about.html">
+                            <span class="r-item__num">03</span>
+                            <span class="r-item__info">
+                                <span class="r-item__title" style="display:block">ABOUT ME</span>
+                                <span class="r-item__cat" style="display:block">THE PERSON BEHIND THE PIXELS</span>
+                            </span>
+                            <span class="r-item__view">VIEW →</span>
+                        </a>
+
+                        <div class="r-divider"></div>
+                        <div class="r-row"><span>STATUS</span><span>ALWAYS MAKING</span></div>
+                        <div class="r-row"><span>SECTIONS</span><span>03</span></div>
+                        <div class="r-divider"></div>
+
+                        <div class="r-footer">
+                            <div>THANK YOU FOR VISITING!</div>
+                            <div>LET'S MAKE SOMETHING GOOD.</div>
+                            <a class="r-barcode" href="about.html" aria-label="About Sarah" style="color:inherit;text-decoration:none">
+                                <span class="r-barcode__bars" data-barcode></span>
+                                <span class="r-barcode__num">0 2008 2026 0001</span>
+                            </a>
+                            <div class="r-small">SARAHJUNG.ME</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button type="button" class="crumple-btn" data-crumple disabled>PRINTING YOUR RECEIPT...</button>
+            <div class="crumple-caption" data-caption>PLEASE STAND BY</div>
+        </section>
+    </main>
+
+    <div data-site-footer></div>
+
+    <script src="assets/js/site.js"></script>
+    <script src="assets/js/typing.js"></script>
+    <script src="assets/js/cursor-glow.js"></script>
+    <script src="assets/js/receipt.js"></script>
+</body>
+</html>
