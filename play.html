@@ -1,33 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Intel+One+Mono:wght@400;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
     <title>Play — Sarah Jung</title>
-    <meta name="description" content="Fine art, illustration, and creative experiments by Sarah Jung.">
+
+    <meta name="description"
+          content="A collection of personal artwork, creative experiments, and visual explorations by Sarah Jung.">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/play.css?v=4">
 </head>
-<body data-page="play">
+
+<body data-page="play" class="play-page">
+
+    <!-- Shared navigation -->
     <div data-site-header></div>
 
-    <main>
-        <div class="page-intro">
-            <h1>Play</h1>
-            <p>CREATIVE CODING / ART / EXPERIMENTS</p>
+    <main class="play-main">
+
+        <!-- Page introduction -->
+        <section class="play-intro">
+
+            <h1>Room to <em>play.</em></h1>
+
+            <p>
+                A collection of things I've made out of
+                curiosity, experimentation, and the joy of making.
+            </p>
+
+        </section>
+
+        <!-- Gallery metadata -->
+        <div class="play-gallery-header">
+
+            <span>SELECTED EXPLORATIONS</span>
+            <span id="play-count"></span>
+
         </div>
 
-        <!-- Filled from assets/data/works.js -->
-        <div class="play-grid" data-play-grid></div>
+        <!-- Artwork gallery -->
+        <section
+            class="play-gallery"
+            id="play-gallery"
+            aria-label="Artwork gallery">
+        </section>
+
     </main>
 
+    <!-- Shared interactive footer -->
     <div data-site-footer></div>
 
+    <!-- Fullscreen artwork viewer -->
+    <dialog class="play-lightbox" id="play-lightbox">
+
+        <div class="lightbox-header">
+
+            <span>PLAY / CREATIVE ARCHIVE</span>
+
+            <button
+                type="button"
+                class="lightbox-close"
+                id="lightbox-close"
+                aria-label="Close gallery">
+
+                <span>ESC</span>
+                <span class="close-symbol">×</span>
+
+            </button>
+
+        </div>
+
+        <div class="lightbox-body">
+
+            <!-- Previous artwork -->
+            <button
+                type="button"
+                class="lightbox-arrow lightbox-prev"
+                id="lightbox-prev"
+                aria-label="Previous artwork">
+
+                ‹
+
+            </button>
+
+            <!-- Active artwork -->
+            <div class="lightbox-content">
+
+                <div
+                    class="lightbox-media"
+                    id="lightbox-media">
+                </div>
+
+                <div class="lightbox-caption">
+
+                    <div>
+                        <h2 id="lightbox-title"></h2>
+                        <p id="lightbox-medium"></p>
+                    </div>
+
+                    <span id="lightbox-counter"></span>
+
+                </div>
+
+            </div>
+
+            <!-- Next artwork -->
+            <button
+                type="button"
+                class="lightbox-arrow lightbox-next"
+                id="lightbox-next"
+                aria-label="Next artwork">
+
+                ›
+
+            </button>
+
+        </div>
+
+        <div class="lightbox-hint">
+            USE ← → TO EXPLORE
+        </div>
+
+    </dialog>
+
+    <!-- Scripts -->
     <script src="assets/js/site.js"></script>
-    <script src="assets/data/works.js"></script>
-    <script src="assets/js/play.js"></script>
+    <script src="assets/data/artworks.js?v=1"></script>
+    <script src="assets/js/play.js?v=1"></script>
+
 </body>
+
 </html>

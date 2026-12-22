@@ -1,0 +1,1681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/case-study.css?v=7">
+
+    <title>Guo Lab — Sarah Jung</title>
+    <meta name="description" content="Designing and developing an interactive research website for Carnegie Mellon University's Guo Lab.">
+</head>
+
+<body data-page="work" class="case-page">
+
+    <div data-site-header></div>
+
+    <main class="case-study">
+
+        <!-- PROJECT INTRODUCTION -->
+
+        <header class="case-header">
+
+            <a class="case-back" href="work.html">
+                ← Back to work
+            </a>
+
+            <div class="case-kicker">
+                001 / CLIENT PROJECT / 2026
+            </div>
+
+            <h1>Guo <em>Lab.</em></h1>
+
+            <p class="case-headline">
+                Translating the science of space and time
+                into a digital experience.
+            </p>
+
+            <p class="case-introduction">
+                Working with Carnegie Mellon University's Guo Lab,
+                I designed and developed a research website that
+                communicates the lab's scientific identity through
+                an interactive tissue-inspired visualization and
+                a clear, research-focused information architecture.
+            </p>
+
+            <div class="case-header-actions">
+
+                <div class="case-tags">
+                    <span>Web Design</span>
+                    <span>UX/UI</span>
+                    <span>Creative Development</span>
+                </div>
+
+                <a
+                    class="case-visit-button"
+                    href="https://guo-lab.org"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    Visit Guo Lab
+                    <span aria-hidden="true">↗</span>
+
+                </a>
+
+            </div>
+
+            <div class="case-details">
+
+                <div>
+                    <span class="case-label">CLIENT</span>
+                    <p>Guo Lab<br>Carnegie Mellon University</p>
+                </div>
+
+                <div>
+                    <span class="case-label">TIMELINE</span>
+                    <p>Fall 2026</p>
+                </div>
+
+                <div>
+                    <span class="case-label">ROLE</span>
+                    <p>
+                        Web Designer<br>
+                        UX/UI Designer<br>
+                        Creative Developer
+                    </p>
+                </div>
+
+                <div>
+                    <span class="case-label">TOOLS</span>
+                    <p>
+                        Figma, FigJam, Illustrator<br>
+                        Figma Sites, React, TypeScript<br>
+                        Canvas API
+                    </p>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- HERO VIDEO -->
+
+        <figure class="case-hero">
+
+            <video
+                src="assets/images/work/guo/homepage.mp4"
+                muted
+                loop
+                playsinline
+                controls
+                preload="metadata"
+                data-autoplay>
+            </video>
+
+            <figcaption>
+                Final homepage — computational tissue-inspired
+                visualization integrated into the research website.
+            </figcaption>
+
+        </figure>
+
+        <div class="case-layout">
+
+            <!-- STICKY SIDEBAR -->
+
+            <aside class="case-sidebar">
+
+                <nav aria-label="Case study contents">
+
+                    <p class="case-label">CONTENTS</p>
+
+                    <a href="#context" class="active">Context</a>
+                    <a href="#challenge">The challenge</a>
+                    <a href="#research">Research</a>
+                    <a href="#exploration">Design exploration</a>
+                    <a href="#experiments">Creative coding</a>
+                    <a href="#decisions">Key design decisions</a>
+                    <a href="#final">Final design</a>
+                    <a href="#outcome">Outcome & handoff</a>
+                    <a href="#reflection">Reflection</a>
+
+                </nav>
+
+            </aside>
+
+            <article class="case-content">
+
+                <!-- 01 CONTEXT -->
+
+                <section class="case-section" id="context">
+
+                    <div class="case-section-label">
+                        01 — CONTEXT
+                    </div>
+
+                    <h2>
+                        Designing for a lab that studies change.
+                    </h2>
+
+                    <p>
+                        The Guo Lab studies spatiotemporal biology:
+                        how human tissues are organized in space and
+                        how they change over time. Its research brings
+                        together spatial mapping of human tissue
+                        specimens and engineered tissue models to
+                        better understand biological behavior and disease.
+                    </p>
+
+                    <p>
+                        During my initial conversation with principal
+                        investigator Jason Guo, we discussed how the
+                        website could move beyond a standard academic
+                        template while remaining practical for prospective
+                        students and researchers.
+                    </p>
+
+                    <p>
+                        I was responsible for both the design and
+                        implementation of the website, from establishing
+                        its visual direction to developing its
+                        interactive components.
+                    </p>
+
+                    <div class="case-insight-grid">
+
+                        <div class="case-insight">
+                            <span class="case-label">CLIENT GOAL</span>
+                            <h3>Distinct identity.</h3>
+                            <p>
+                                Reflect the lab's specific research
+                                instead of relying on generic
+                                laboratory imagery.
+                            </p>
+                        </div>
+
+                        <div class="case-insight">
+                            <span class="case-label">EXPERIENCE GOAL</span>
+                            <h3>Intentional motion.</h3>
+                            <p>
+                                Make the experience visually dynamic
+                                through creative code and meaningful
+                                interaction.
+                            </p>
+                        </div>
+
+                        <div class="case-insight">
+                            <span class="case-label">PRACTICAL GOAL</span>
+                            <h3>Easy to maintain.</h3>
+                            <p>
+                                Support familiar academic content
+                                and future updates by the lab.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- 02 CHALLENGE -->
+
+                <section class="case-section" id="challenge">
+
+                    <div class="case-section-label">
+                        02 — THE CHALLENGE
+                    </div>
+
+                    <h2>
+                        Scientific complexity shouldn't mean
+                        navigational complexity.
+                    </h2>
+
+                    <p>
+                        While reviewing existing academic research
+                        websites, I noticed that accessing meaningful
+                        research information often required navigating
+                        through multiple subpages and disconnected links.
+                    </p>
+
+                    <p>
+                        Although these websites contained valuable
+                        information, their structure sometimes made it
+                        difficult to quickly understand what a lab studied,
+                        what made its research distinctive, and how
+                        prospective students could get involved.
+                    </p>
+
+                    <p>
+                        For the Guo Lab, the challenge was twofold:
+                        simplify access to academic information while
+                        establishing a visual identity that reflected
+                        the specificity of its research.
+                    </p>
+
+                    <div class="case-question">
+
+                        <span class="case-label">DESIGN QUESTION</span>
+
+                        <p>
+                            How might we communicate the complexity
+                            of biological systems through an experience
+                            that feels both scientifically credible
+                            and approachable?
+                        </p>
+
+                    </div>
+
+                </section>
+
+                <!-- 03 RESEARCH -->
+
+                <section class="case-section" id="research">
+
+                    <div class="case-section-label">
+                        03 — RESEARCH
+                    </div>
+
+                    <h2>
+                        Learning the science before designing
+                        the interface.
+                    </h2>
+
+                    <p>
+                        My research extended beyond existing laboratory
+                        websites into the visual language of spatial
+                        biology itself. I explored how cellular
+                        distributions, fluorescence microscopy, tissue
+                        mapping, and organic structures could inform
+                        a digital experience.
+                    </p>
+
+                    <p>
+                        Rather than reproducing scientific imagery
+                        directly, I wanted to investigate how its
+                        underlying visual properties could be
+                        translated into a generative system.
+                    </p>
+
+                    <!-- SCIENTIFIC REFERENCES -->
+
+                    <div class="case-reference-grid">
+
+                        <figure class="case-reference">
+
+                            <img
+                                src="assets/images/work/guo/fluorescence.jpeg"
+                                alt="Fluorescence microscopy reference"
+                                loading="lazy">
+
+                            <figcaption>
+                                <strong>Fluorescence microscopy</strong>
+                                <span>
+                                    Luminous color, contrast,
+                                    and layered transparency.
+                                </span>
+                            </figcaption>
+
+                        </figure>
+
+                        <figure class="case-reference">
+
+                            <img
+                                src="assets/images/work/guo/spatial-mapping.jpeg"
+                                alt="Spatial tissue mapping reference"
+                                loading="lazy">
+
+                            <figcaption>
+                                <strong>Spatial mapping</strong>
+                                <span>
+                                    Particle distribution, density,
+                                    and cellular relationships.
+                                </span>
+                            </figcaption>
+
+                        </figure>
+
+                        <figure class="case-reference">
+
+                            <img
+                                src="assets/images/work/guo/tissue-structure.jpeg"
+                                alt="Biological tissue structure reference"
+                                loading="lazy">
+
+                            <figcaption>
+                                <strong>Tissue structures</strong>
+                                <span>
+                                    Organic contours, layering,
+                                    and interconnected forms.
+                                </span>
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                    <!-- Add original scientific image credits here -->
+
+                    <h3>
+                        Translating scientific concepts into design.
+                    </h3>
+
+                    <div class="case-insight-grid">
+
+                        <div class="case-insight">
+                            <span class="case-label">SPACE</span>
+                            <h3>Organization</h3>
+                            <p>
+                                Mathematical point distributions
+                                inspired by the spatial arrangement
+                                of biological cells.
+                            </p>
+                        </div>
+
+                        <div class="case-insight">
+                            <span class="case-label">RELATIONSHIPS</span>
+                            <h3>Connection</h3>
+                            <p>
+                                Layered particles and interconnected
+                                structures suggesting relationships
+                                between cells.
+                            </p>
+                        </div>
+
+                        <div class="case-insight">
+                            <span class="case-label">TIME</span>
+                            <h3>Transformation</h3>
+                            <p>
+                                Continuous movement and responsive
+                                animation reflecting change
+                                over time.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <h3>Who are we designing for?</h3>
+
+                    <div class="case-audience">
+
+                        <div>
+                            <span class="case-label">
+                                PRIMARY AUDIENCE
+                            </span>
+                            <h3>Prospective PhD students</h3>
+                            <p>
+                                Understand the lab's research focus,
+                                explore opportunities, and assess
+                                whether their interests align.
+                            </p>
+                        </div>
+
+                        <div>
+                            <span class="case-label">
+                                SECONDARY AUDIENCE
+                            </span>
+                            <h3>Researchers and collaborators</h3>
+                            <p>
+                                Identify shared research interests,
+                                access publications, and learn about
+                                the people behind the research.
+                            </p>
+                        </div>
+
+                        <div>
+                            <span class="case-label">
+                                ADDITIONAL AUDIENCE
+                            </span>
+                            <h3>Academic visitors</h3>
+                            <p>
+                                Develop a broader understanding of
+                                the lab's scientific mission
+                                and contributions.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <h3>A direct path to research.</h3>
+
+                    <p>
+                        I structured the website around six primary
+                        destinations, making research, publications,
+                        people, and recruitment information directly
+                        accessible without unnecessary navigation.
+                    </p>
+
+                    <div class="case-sitemap">
+
+                        <div class="sitemap-root">Home</div>
+
+                        <div class="sitemap-branches">
+                            <span>News</span>
+                            <span>Research</span>
+                            <span>People</span>
+                            <span>Publications</span>
+                            <span>Open Positions</span>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- 04 DESIGN EXPLORATION -->
+
+                <section class="case-section" id="exploration">
+
+                    <div class="case-section-label">
+                        04 — DESIGN EXPLORATION
+                    </div>
+
+                    <h2>
+                        Three approaches to the same
+                        scientific identity.
+                    </h2>
+
+                    <p>
+                        Rather than committing to one visual direction
+                        immediately, I developed three concepts that
+                        explored different relationships between
+                        scientific credibility, visual experimentation,
+                        and information clarity.
+                    </p>
+
+                    <div class="case-concept-grid">
+
+                        <figure class="case-concept">
+
+                            <img
+                                src="assets/images/work/guo/direction-01-ss.png"
+                                alt="First website design exploration"
+                                loading="lazy">
+
+                            <figcaption>
+                                <strong>Initial exploration 01</strong>
+                                <span>
+                                    Exploring visual identity,
+                                    composition, and hierarchy.
+                                </span>
+                            </figcaption>
+
+                        </figure>
+
+                        <figure class="case-concept">
+
+                            <img
+                                src="assets/images/work/guo/direction-02-ss.png"
+                                alt="Second website design exploration"
+                                loading="lazy">
+
+                            <figcaption>
+                                <strong>Initial exploration 02</strong>
+                                <span>
+                                    An alternative approach to
+                                    color and visual organization.
+                                </span>
+                            </figcaption>
+
+                        </figure>
+
+                        <figure class="case-concept case-concept--selected">
+
+                            <img
+                                src="assets/images/work/guo/final-direction-ss.png"
+                                alt="Selected final website design direction"
+                                loading="lazy">
+
+                            <figcaption>
+                                <strong>Selected direction</strong>
+                                <span>
+                                    Immersive, computational,
+                                    and microscopy-inspired.
+                                </span>
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                    <div class="case-direction">
+
+                        <span class="case-label">
+                            VISUAL APPROACH 01
+                        </span>
+
+                        <h3>Immersive and computational.</h3>
+
+                        <p>
+                            A dark visual environment inspired by
+                            fluorescence microscopy and computational
+                            tissue imaging. Luminous structures and
+                            responsive movement establish a strong
+                            scientific identity.
+                        </p>
+
+                    </div>
+
+                    <div class="case-direction">
+
+                        <span class="case-label">
+                            VISUAL APPROACH 02
+                        </span>
+
+                        <h3>Structured and editorial.</h3>
+
+                        <p>
+                            A lighter, grid-based visual system
+                            emphasizing modular organization,
+                            approachable typography, and clear
+                            communication of research information.
+                        </p>
+
+                    </div>
+
+                    <div class="case-direction">
+
+                        <span class="case-label">
+                            VISUAL APPROACH 03
+                        </span>
+
+                        <h3>Organic and experimental.</h3>
+
+                        <p>
+                            A softer visual palette combined with
+                            generative background elements, exploring
+                            how expressive interaction could coexist
+                            with an academic research identity.
+                        </p>
+
+                    </div>
+
+                    <div class="case-media-grid">
+
+                        <figure>
+
+                            <video
+                                src="assets/images/work/guo/direction-01.mp4"
+                                muted
+                                loop
+                                playsinline
+                                controls
+                                preload="metadata"
+                                data-autoplay>
+                            </video>
+
+                            <figcaption>
+                                Alternative website exploration — 01
+                            </figcaption>
+
+                        </figure>
+
+                        <figure>
+
+                            <video
+                                src="assets/images/work/guo/direction-02.mp4"
+                                muted
+                                loop
+                                playsinline
+                                controls
+                                preload="metadata"
+                                data-autoplay>
+                            </video>
+
+                            <figcaption>
+                                Alternative website exploration — 02
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                    <div class="case-callout">
+
+                        <span class="case-label">CLIENT FEEDBACK</span>
+
+                        <h3>
+                            An immersive homepage,
+                            a structured information system.
+                        </h3>
+
+                        <p>
+                            Through conversations with Jason, we
+                            identified the immersive direction as
+                            the strongest representation of the
+                            lab's research.
+                        </p>
+
+                        <p>
+                            Rather than choosing one concept in its
+                            entirety, I retained selected editorial
+                            layout elements from the alternative
+                            directions, particularly for pages that
+                            prioritize reading and information retrieval.
+                        </p>
+
+                    </div>
+
+                </section>
+
+                <!-- 05 CREATIVE CODING -->
+
+                <section class="case-section" id="experiments">
+
+                    <div class="case-section-label">
+                        05 — COMPUTATIONAL EXPLORATION
+                    </div>
+
+                    <h2>
+                        From mathematical points to
+                        living structures.
+                    </h2>
+
+                    <p>
+                        Instead of treating the homepage background
+                        as a decorative image, I approached it as
+                        a computational design problem: how could
+                        mathematical rules generate visual structures
+                        reminiscent of biological tissues?
+                    </p>
+
+                    <p>
+                        Using React, TypeScript, and the HTML Canvas
+                        API, I explored particle distribution,
+                        organic geometry, light, movement,
+                        and interaction.
+                    </p>
+
+                    <div class="case-experiment-intro">
+
+                        <span class="case-label">
+                            SIX COMPUTATIONAL STUDIES
+                        </span>
+
+                        <p>
+                            Additional coding explorations documenting
+                            how individual computational techniques
+                            influence the visual character of the
+                            tissue-inspired system.
+                        </p>
+
+                    </div>
+
+                    <div class="case-experiment-grid">
+
+                        <!-- EXPERIMENT 01 -->
+
+                        <figure>
+
+                            <video
+                                src="assets/images/work/guo/experiment-01.mp4"
+                                muted
+                                loop
+                                playsinline
+                                controls
+                                preload="metadata"
+                                data-autoplay>
+                            </video>
+
+                            <figcaption>
+                                <span class="case-label">STUDY 01</span>
+                                <strong>Spatial distribution</strong>
+                                <span>
+                                    Exploring mathematical point
+                                    distributions as a foundation
+                                    for tissue-like organization.
+                                </span>
+                            </figcaption>
+
+                        </figure>
+
+                        <!-- EXPERIMENT 02 -->
+
+                        <figure>
+
+                            <video
+                                src="assets/images/work/guo/experiment-02.mp4"
+                                muted
+                                loop
+                                playsinline
+                                controls
+                                preload="metadata"
+                                data-autoplay>
+                            </video>
+
+                            <figcaption>
+                                <span class="case-label">STUDY 02</span>
+                                <strong>Organic clustering</strong>
+                                <span>
+                                    Investigating localized particle
+                                    populations and varying
+                                    spatial densities.
+                                </span>
+                            </figcaption>
+
+                        </figure>
+
+                        <!-- EXPERIMENT 03 -->
+
+                        <figure>
+
+                            <video
+                                src="assets/images/work/guo/experiment-03.mp4"
+                                muted
+                                loop
+                                playsinline
+                                controls
+                                preload="metadata"
+                                data-autoplay>
+                            </video>
+
+                            <figcaption>
+                                <span class="case-label">STUDY 03</span>
+                                <strong>Fluorescence & membranes</strong>
+                                <span>
+                                    Exploring sinusoidal distortion,
+                                    luminous contours, transparency,
+                                    and layered blending.
+                                </span>
+                            </figcaption>
+
+                        </figure>
+
+                        <!-- EXPERIMENT 04 -->
+
+                        <figure>
+
+                            <video
+                                src="assets/images/work/guo/experiment-04.mp4"
+                                muted
+                                loop
+                                playsinline
+                                controls
+                                preload="metadata"
+                                data-autoplay>
+                            </video>
+
+                            <figcaption>
+                                <span class="case-label">STUDY 04</span>
+                                <strong>Environmental responsiveness</strong>
+                                <span>
+                                    Investigating how particle
+                                    movement can respond to
+                                    visitor interaction.
+                                </span>
+                            </figcaption>
+
+                        </figure>
+
+                        <!-- EXPERIMENT 05 -->
+
+                        <figure>
+
+                            <video
+                                src="assets/images/work/guo/experiment-05.mp4"
+                                muted
+                                loop
+                                playsinline
+                                controls
+                                preload="metadata"
+                                data-autoplay>
+                            </video>
+
+                            <figcaption>
+                                <span class="case-label">STUDY 05</span>
+                                <strong>Perspective & depth</strong>
+                                <span>
+                                    Exploring spatial transformation,
+                                    dimensionality, and
+                                    perspective projection.
+                                </span>
+                            </figcaption>
+
+                        </figure>
+
+                        <!-- EXPERIMENT 06 -->
+
+                        <figure>
+
+                            <video
+                                src="assets/images/work/guo/experiment-06.mp4"
+                                muted
+                                loop
+                                playsinline
+                                controls
+                                preload="metadata"
+                                data-autoplay>
+                            </video>
+
+                            <figcaption>
+                                <span class="case-label">STUDY 06</span>
+                                <strong>Alternative visual language</strong>
+                                <span>
+                                    Investigating softer palettes
+                                    and translucent cellular
+                                    structures.
+                                </span>
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                    <p class="case-note">
+                        These visualizations are conceptual
+                        interpretations of biological structures,
+                        not representations of actual experimental data.
+                    </p>
+
+                    <!-- CODE BREAKDOWN -->
+
+                    <h3>Inside the final visualization.</h3>
+
+                    <p>
+                        The final canvas combines a deterministic
+                        particle distribution, mathematical wave
+                        functions, and localized pointer interaction
+                        to create a continuously evolving visual field.
+                    </p>
+
+                    <div class="case-code-grid">
+
+                        <div class="case-code-card">
+
+                            <span class="case-label">
+                                01 / POINT GENERATION
+                            </span>
+
+                            <pre><code><span class="code-function">nodes.push</span>({
+  a: rand() * TAU,
+  r: Math.pow(rand(), 0.55),
+  size: 1.2 + rand() * 3.2,
+  group: Math.floor(rand() * 14),
+});</code></pre>
+
+                            <h3>Building a spatial field.</h3>
+
+                            <p>
+                                A seeded random distribution provides
+                                consistent variation in particle
+                                position, size, and color grouping.
+                            </p>
+
+                        </div>
+
+                        <div class="case-code-card">
+
+                            <span class="case-label">
+                                02 / ORGANIC GEOMETRY
+                            </span>
+
+                            <pre><code><span class="code-keyword">const</span> rings =
+  Math.sin(p.a * 6 + p.r * 17
+  + t * 5.2) * 0.085;
+
+<span class="code-keyword">const</span> fold =
+  Math.sin(p.a * 3 - p.r * 11
+  + t * 7) * (0.045 + t * 0.075);</code></pre>
+
+                            <h3>Introducing organic variation.</h3>
+
+                            <p>
+                                Layered sinusoidal functions deform
+                                radial geometry, generating irregular
+                                tissue-like contours that evolve
+                                with scrolling.
+                            </p>
+
+                        </div>
+
+                        <div class="case-code-card">
+
+                            <span class="case-label">
+                                03 / POINTER RESPONSE
+                            </span>
+
+                            <pre><code><span class="code-keyword">const</span> dist = Math.hypot(dx, dy);
+
+<span class="code-keyword">const</span> influence =
+  Math.max(0, 1 - dist / 155);
+
+<span class="code-keyword">if</span> (dist &gt; 0.001) {
+  x += (dx / dist) * influence * 19;
+  y += (dy / dist) * influence * 19;
+}</code></pre>
+
+                            <h3>Making the field responsive.</h3>
+
+                            <p>
+                                A localized repulsion effect displaces
+                                nearby particles in response to the
+                                visitor's cursor without disrupting
+                                the entire composition.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="case-callout">
+
+                        <span class="case-label">
+                            TECHNICAL CHALLENGE
+                        </span>
+
+                        <h3>
+                            A visualization is not yet an interface.
+                        </h3>
+
+                        <p>
+                            Developing the generative system was
+                            only part of the challenge. Integrating
+                            the canvas into the website required
+                            additional attention to positioning,
+                            resizing, scrolling behavior, and
+                            content readability.
+                        </p>
+
+                        <p>
+                            The animation needed to feel like an
+                            intentional part of the experience,
+                            rather than an independent coding
+                            experiment placed behind the content.
+                        </p>
+
+                    </div>
+
+                </section>
+
+                <!-- 06 DESIGN DECISIONS -->
+
+                <section class="case-section" id="decisions">
+
+                    <div class="case-section-label">
+                        06 — KEY DESIGN DECISIONS
+                    </div>
+
+                    <h2>
+                        Finding the balance between
+                        expression and clarity.
+                    </h2>
+
+                    <div class="case-decision">
+
+                        <span class="case-label">DECISION 01</span>
+
+                        <h3>
+                            From static imagery to
+                            generative visualization.
+                        </h3>
+
+                        <p>
+                            Conventional scientific imagery could
+                            communicate what the lab studies, but
+                            an interactive visualization offered
+                            an opportunity to express how biological
+                            systems change.
+                        </p>
+
+                        <p>
+                            I developed a dynamic homepage that
+                            responds to scrolling and cursor movement,
+                            connecting the visitor's interaction with
+                            the lab's interest in spatial and
+                            temporal relationships.
+                        </p>
+
+                    </div>
+
+                    <div class="case-decision">
+
+                        <span class="case-label">DECISION 02</span>
+
+                        <h3>
+                            From visual abundance to
+                            intentional restraint.
+                        </h3>
+
+                        <p>
+                            Early explorations experimented with
+                            lighter backgrounds and broader color
+                            palettes. However, these directions were
+                            less aligned with the immersive
+                            microscopy-inspired identity we wanted
+                            to establish.
+                        </p>
+
+                        <p>
+                            I narrowed the palette and refined the
+                            visual hierarchy, allowing the luminous
+                            graphics to remain expressive without
+                            competing excessively with the
+                            scientific content.
+                        </p>
+
+                        <div class="case-comparison">
+
+                            <figure>
+
+                                <img
+                                    src="assets/images/work/guo/direction-02-ss.png"
+                                    alt="Alternative visual direction"
+                                    loading="lazy">
+
+                                <figcaption>
+                                    Alternative visual exploration
+                                </figcaption>
+
+                            </figure>
+
+                            <figure>
+
+                                <img
+                                    src="assets/images/work/guo/final-direction-ss.png"
+                                    alt="Final selected visual direction"
+                                    loading="lazy">
+
+                                <figcaption>
+                                    Refined final direction
+                                </figcaption>
+
+                            </figure>
+
+                        </div>
+
+                    </div>
+
+                    <div class="case-decision">
+
+                        <span class="case-label">DECISION 03</span>
+
+                        <h3>
+                            Different pages, different
+                            information priorities.
+                        </h3>
+
+                        <p>
+                            While the homepage establishes the
+                            lab's identity through interaction,
+                            research and publication pages need
+                            to prioritize reading and
+                            information retrieval.
+                        </p>
+
+                        <p>
+                            I used restrained typography, modular
+                            layouts, and consistent information
+                            hierarchies to balance the complexity
+                            of the homepage visualization.
+                        </p>
+
+                    </div>
+
+                    <div class="case-decision">
+
+                        <span class="case-label">DECISION 04</span>
+
+                        <h3>
+                            Designing through continuous communication.
+                        </h3>
+
+                        <p>
+                            Regular communication with Jason allowed
+                            me to refine both the visual direction
+                            and organization of information.
+                        </p>
+
+                        <p>
+                            Rather than treating the initial concepts
+                            as fixed proposals, I incorporated feedback
+                            throughout the design and development
+                            process, identifying which elements
+                            best supported the lab's identity.
+                        </p>
+
+                    </div>
+
+                </section>
+
+                <!-- 07 FINAL DESIGN -->
+
+                <section class="case-section" id="final">
+
+                    <div class="case-section-label">
+                        07 — FINAL DESIGN
+                    </div>
+
+                    <h2>
+                        One identity, different ways to explore.
+                    </h2>
+
+                    <p>
+                        The final website balances an expressive entry
+                        point with direct navigation and a restrained
+                        visual system for communicating scientific content.
+                        Each page serves a different purpose while
+                        maintaining a cohesive identity.
+                    </p>
+
+
+                    <!-- OVERALL WEBSITE -->
+
+                    <figure class="case-media">
+
+                        <img
+                            src="assets/images/work/guo/layout-images.png"
+                            alt="Overview of the Guo Lab website layouts"
+                            loading="lazy">
+
+                        <figcaption>
+                            Overview of the final website experience.
+                        </figcaption>
+
+                    </figure>
+
+
+                    <!-- HOMEPAGE -->
+
+                    <!-- HOMEPAGE -->
+
+                    <div class="case-feature">
+
+                        <span class="case-label">
+                            01 / HOMEPAGE
+                        </span>
+
+                        <h3>
+                            An interactive introduction to spatial biology.
+                        </h3>
+
+                        <p>
+                            The homepage establishes the lab's identity through
+                            an immersive computational visualization. Organic
+                            particle distributions, luminous contours, and
+                            responsive movement communicate the lab's interest
+                            in biological transformation across space and time.
+                        </p>
+
+                        <p>
+                            This expressive entry point contrasts with the more
+                            structured interior pages, allowing the website to
+                            balance visual experimentation with straightforward
+                            access to scientific information.
+                        </p>
+
+                    </div>
+
+                    <!-- RESEARCH PAGE -->
+
+                    <!-- RESEARCH PAGE -->
+
+                    <div class="case-feature">
+
+                        <span class="case-label">02 / RESEARCH</span>
+
+                        <h3>
+                            Translating scientific concepts into visual symbols.
+                        </h3>
+
+                        <p>
+                            I designed three custom graphical symbols to represent
+                            the lab's research areas, using recurring geometric
+                            forms and cellular arrangements to communicate
+                            space, time, and engineered biological systems.
+                        </p>
+
+                        <figure class="case-media">
+
+                            <img
+                                src="assets/images/work/guo/research-page.webp"
+                                alt="Guo Lab research page with custom scientific illustrations"
+                                loading="lazy">
+
+                            <figcaption>
+                                Research page — custom iconography and a
+                                three-column information hierarchy.
+                            </figcaption>
+
+                        </figure>
+
+                        <div class="case-icon-rationale">
+
+                            <div>
+                                <span class="case-label">SPACE</span>
+                                <h4>Spatial organization</h4>
+                                <p>
+                                    Cellular arrangements represent the spatial
+                                    relationships within human tissues.
+                                </p>
+                            </div>
+
+                            <div>
+                                <span class="case-label">TIME</span>
+                                <h4>Biological change</h4>
+                                <p>
+                                    A continuous curve represents the evolution
+                                    of biological systems over time.
+                                </p>
+                            </div>
+
+                            <div>
+                                <span class="case-label">ENGINEERING</span>
+                                <h4>Structured environments</h4>
+                                <p>
+                                    A modular grid represents engineered
+                                    platforms for studying human tissues.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <!-- PUBLICATIONS -->
+
+                    <div class="case-feature">
+
+                        <span class="case-label">
+                            03 / PUBLICATIONS
+                        </span>
+
+                        <h3>
+                            Balancing visual engagement with academic readability.
+                        </h3>
+
+                        <p>
+                            Unlike the homepage, the publications page
+                            prioritizes information retrieval. Its primary
+                            function is to help researchers and prospective
+                            collaborators discover and access the lab's
+                            published work.
+                        </p>
+
+                        <p>
+                            I incorporated journal covers as a visual
+                            introduction to the publications, followed
+                            by a structured list that distinguishes
+                            article titles, authors, publication details,
+                            and supporting links.
+                        </p>
+
+                        <figure class="case-media">
+
+                            <img
+                                src="assets/images/work/guo/publications-page.webp"
+                                alt="Guo Lab publications page featuring journal covers and academic citations"
+                                loading="lazy">
+
+                            <figcaption>
+                                Publications page — editorial composition
+                                and structured academic information.
+                            </figcaption>
+
+                        </figure>
+
+                        <div class="case-feature-note">
+
+                            <span class="case-label">
+                                DESIGN INTENTION
+                            </span>
+
+                            <p>
+                                Retain the lab's visual identity while
+                                allowing scientific content to take
+                                priority over decorative interaction.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- RESPONSIVE DESIGN -->
+
+                    <div class="case-feature">
+
+                        <span class="case-label">
+                            04 / RESPONSIVE DESIGN
+                        </span>
+
+                        <h3>
+                            Maintaining clarity across screen sizes.
+                        </h3>
+
+                        <p>
+                            Academic websites are accessed across a range
+                            of devices, making responsive formatting an
+                            important part of the implementation.
+                        </p>
+
+                        <div class="case-responsive-showcase">
+
+                            <figure class="case-mobile-preview">
+
+                                <img
+                                    src="assets/images/work/guo/news-mobile.webp"
+                                    alt="Guo Lab news page at a narrower screen size"
+                                    loading="lazy">
+
+                                <figcaption>
+                                    News page — narrow viewport.
+                                </figcaption>
+
+                            </figure>
+
+                            <div class="case-responsive-details">
+
+                                <span class="case-label">
+                                    RESPONSIVE CONSIDERATIONS
+                                </span>
+
+                                <div class="case-responsive-item">
+
+                                    <span>01</span>
+
+                                    <div>
+
+                                        <h4>Flexible composition</h4>
+
+                                        <p>
+                                            Images and content adapt to
+                                            the available screen width
+                                            while preserving the overall
+                                            visual hierarchy.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="case-responsive-item">
+
+                                    <span>02</span>
+
+                                    <div>
+
+                                        <h4>Consistent information hierarchy</h4>
+
+                                        <p>
+                                            Dates, locations, and news
+                                            descriptions remain visually
+                                            distinguishable through
+                                            typography and spacing.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="case-responsive-item">
+
+                                    <span>03</span>
+
+                                    <div>
+
+                                        <h4>Visual continuity</h4>
+
+                                        <p>
+                                            The dark background, restrained
+                                            typography, and dividing lines
+                                            maintain a consistent identity
+                                            across different layouts.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PEOPLE AND OPPORTUNITIES -->
+
+                    <div class="case-feature">
+
+                        <span class="case-label">
+                            05 / PEOPLE & OPPORTUNITIES
+                        </span>
+
+                        <h3>
+                            Connecting prospective researchers with the lab.
+                        </h3>
+
+                        <p>
+                            With prospective PhD students as the primary
+                            audience, dedicated Team and Open Positions
+                            pages provide direct access to information
+                            about the researchers behind the work and
+                            opportunities to become involved.
+                        </p>
+
+                        <p>
+                            These pages prioritize straightforward
+                            communication, ensuring that visitors can
+                            move from discovering the lab's research
+                            to exploring potential opportunities.
+                        </p>
+
+                    </div>
+
+
+                    <!-- VISUAL IDENTITY -->
+
+                    <!-- VISUAL IDENTITY -->
+
+                    <div class="case-feature">
+
+                        <span class="case-label">06 / VISUAL IDENTITY</span>
+
+                        <h3>A consistent system rooted in science.</h3>
+
+                        <p>
+                            A restrained palette inspired by fluorescence
+                            microscopy brings visual continuity to the
+                            website's scientific imagery, custom iconography,
+                            and typography.
+                        </p>
+
+                        <div class="case-identity-compact">
+
+                            <div class="identity-mark">
+
+                                <span class="case-label">WEBSITE MARK</span>
+
+                                <img
+                                    src="assets/images/work/guo/guo-logo.png?v=2"
+                                    alt="Guo Lab website mark"
+                                    loading="lazy">
+
+                            </div>
+
+                            <div class="identity-palette">
+
+                                <span class="case-label">VISUAL PALETTE</span>
+
+                                <div class="identity-swatches">
+
+                                    <div>
+                                        <div class="identity-color"
+                                            style="background:#000000"></div>
+                                        <span>Background</span>
+                                        <small>#000000</small>
+                                    </div>
+
+                                    <div>
+                                        <div class="identity-color"
+                                            style="background:#f5f5f5"></div>
+                                        <span>Typography</span>
+                                        <small>#F5F5F5</small>
+                                    </div>
+
+                                    <div>
+                                        <div class="identity-color"
+                                            style="background:#79aaa0"></div>
+                                        <span>Cellular green</span>
+                                        <small>#79AAA0</small>
+                                    </div>
+
+                                    <div>
+                                        <div class="identity-color"
+                                            style="background:#a56aaf"></div>
+                                        <span>Cellular purple</span>
+                                        <small>#A56AAF</small>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    </section>
+                <!-- 08 OUTCOME -->
+
+                <!-- 08 OUTCOME & HANDOFF -->
+
+                <section class="case-section" id="outcome">
+
+                    <div class="case-section-label">
+                        08 — OUTCOME & HANDOFF
+                    </div>
+
+                    <h2>
+                        A website designed to evolve with the lab.
+                    </h2>
+
+                    <p>
+                        The final website establishes a distinctive digital
+                        identity for the Guo Lab while providing prospective
+                        researchers and collaborators with direct access to
+                        its research, publications, team, and opportunities.
+                    </p>
+
+                    <p>
+                        Beyond designing and developing the website, I
+                        transferred ownership through Figma Sites, allowing
+                        the lab to independently manage and update its
+                        content as its research and team continue to evolve.
+                    </p>
+
+                    <p>
+                        Working directly with the principal investigator
+                        throughout the project allowed me to refine the
+                        experience around the lab's scientific identity,
+                        communication goals, and long-term needs.
+                    </p>
+
+                </section>
+                <!-- 09 REFLECTION -->
+
+                <section class="case-section" id="reflection">
+
+                    <div class="case-section-label">
+                        09 — REFLECTION
+                    </div>
+
+                    <h2>What I learned.</h2>
+
+                    <div class="case-reflection">
+
+                        <h3>Code as a design material.</h3>
+
+                        <p>
+                            Programming became an integral part
+                            of my visual exploration rather than
+                            simply a means of implementing a
+                            finished design. Adjusting mathematical
+                            relationships, particle behavior,
+                            and graphical parameters allowed
+                            me to discover visual possibilities
+                            through experimentation.
+                        </p>
+
+                    </div>
+
+                    <div class="case-reflection">
+
+                        <h3>
+                            Designing within technical constraints.
+                        </h3>
+
+                        <p>
+                            Developing the visualization required
+                            balancing animation, responsive formatting,
+                            and the readability of the website.
+                            A visually compelling experiment does
+                            not necessarily translate directly
+                            into an effective interface.
+                        </p>
+
+                    </div>
+
+                    <div class="case-reflection">
+
+                        <h3>
+                            Designing with, not just for, a client.
+                        </h3>
+
+                        <p>
+                            Continuous communication helped me
+                            understand which creative decisions
+                            supported the lab's identity and
+                            which needed further refinement.
+                        </p>
+
+                    </div>
+
+                    <div class="case-reflection">
+
+                        <h3>Looking forward.</h3>
+
+                        <p>
+                            With additional time, I would further
+                            develop the individual research pages,
+                            introduce more detailed scientific
+                            graphics, and explore additional ways
+                            to communicate the relationships
+                            between the lab's research areas.
+                        </p>
+
+                        <p>
+                            I would also evaluate the experience
+                            with prospective PhD students to
+                            better understand how effectively
+                            the website supports their
+                            information needs.
+                        </p>
+
+                    </div>
+
+                </section>
+
+                <div class="case-end">
+
+                    <span class="case-label">
+                        END OF CASE STUDY
+                    </span>
+
+                    <a href="work.html">
+                        Explore all work ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </main>
+
+    <div data-site-footer></div>
+
+    <script src="assets/js/site.js"></script>
+    <script src="assets/js/case-study.js?v=3"></script>
+
+</body>
+</html>

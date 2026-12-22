@@ -1,0 +1,898 @@
+
+/* =========================================
+   CCTV IN MY MIND / UNFILTERED ME
+   ========================================= */
+
+.cctv-page {
+    --cctv-paper: #eeede7;
+    --cctv-border: #d3d1c8;
+    --cctv-ink: #252525;
+    --cctv-mono: "Intel One Mono", monospace;
+}
+
+.cctv-page .case-content {
+    min-width: 0;
+}
+
+.cctv-page .cctv-title {
+    font-size: clamp(52px, 7vw, 108px);
+    line-height: 0.98;
+    letter-spacing: -0.065em;
+}
+
+.cctv-page button,
+.cctv-page input {
+    font: inherit;
+}
+
+.cctv-page button {
+    cursor: pointer;
+}
+
+.cctv-page button:focus-visible,
+.cctv-page input:focus-visible {
+    outline: 2px solid #7463a3;
+    outline-offset: 4px;
+}
+
+/* =========================================
+   INTERACTIVE CCTV MONITOR
+   ========================================= */
+
+.cctv-page .cctv-hero {
+    background: #e8e7df;
+    border: 1px solid var(--cctv-border);
+    border-radius: 8px;
+    padding: clamp(18px, 4vw, 48px);
+    margin: 0 0 90px;
+    overflow: hidden;
+}
+
+.cctv-hero-top,
+.cctv-hero-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--cctv-mono);
+    font-size: 10px;
+    letter-spacing: 0.04em;
+    color: #77776e;
+}
+
+.cctv-recording {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.cctv-recording i {
+    display: block;
+    width: 7px;
+    height: 7px;
+    background: #c94242;
+    border-radius: 50%;
+    animation: cctv-record 2s infinite;
+}
+
+@keyframes cctv-record {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+}
+
+.cctv-monitor {
+    width: min(100%, 700px);
+    margin: 36px auto 24px;
+    padding: clamp(12px, 2.5vw, 28px);
+    background: linear-gradient(
+        145deg,
+        #b8b8ae,
+        #92938a 70%,
+        #777970
+    );
+    border: 1px solid #77786f;
+    border-radius: 24px;
+    box-shadow:
+        0 22px 35px #00000018,
+        inset 2px 2px 2px #ffffff55,
+        inset -3px -3px 4px #00000025;
+}
+
+.cctv-screen {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    background: #171917;
+    border: clamp(8px, 1.5vw, 16px) solid #30322e;
+    border-radius: 18px;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.cctv-page .cctv-screen img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #deddd5;
+}
+
+.cctv-scanlines {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 3px,
+        #00000013 3px,
+        #00000013 4px
+    );
+    z-index: 2;
+}
+
+.cctv-screen::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    box-shadow: inset 0 0 35px #00000045;
+    border-radius: inherit;
+    pointer-events: none;
+    z-index: 3;
+}
+
+.cctv-camera-number,
+.cctv-screen-time {
+    position: absolute;
+    z-index: 4;
+    font-family: var(--cctv-mono);
+    font-size: 10px;
+    color: white;
+    text-shadow: 0 1px 4px black;
+    background: #15151570;
+    padding: 5px 7px;
+}
+
+.cctv-camera-number {
+    top: 12px;
+    left: 12px;
+}
+
+.cctv-screen-time {
+    bottom: 12px;
+    right: 12px;
+}
+
+.cctv-static {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    opacity: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+        0deg,
+        #111 0px,
+        #aaa 2px,
+        #555 4px,
+        #eee 6px
+    );
+}
+
+.cctv-screen.is-switching .cctv-static {
+    animation: cctv-switch 0.28s steps(4) both;
+}
+
+@keyframes cctv-switch {
+    0% { opacity: 0; }
+    20% { opacity: 0.85; transform: translateY(-4px); }
+    50% { opacity: 0.4; transform: translateY(4px); }
+    70% { opacity: 0.8; }
+    100% { opacity: 0; transform: none; }
+}
+
+.cctv-monitor-bottom {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.cctv-monitor-brand {
+    font-family: var(--cctv-mono);
+    font-size: 10px;
+    font-weight: 600;
+    color: #393b35;
+}
+
+.cctv-speaker {
+    flex: 1;
+    height: 13px;
+    border-radius: 3px;
+    background: repeating-linear-gradient(
+        90deg,
+        #51534c 0px,
+        #51534c 2px,
+        transparent 2px,
+        transparent 5px
+    );
+}
+
+.cctv-power-light {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #b5df9a;
+    box-shadow: 0 0 7px #b5df9a;
+}
+
+.cctv-channel-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(12px, 3vw, 32px);
+    margin: 30px auto 40px;
+}
+
+.cctv-channel-controls button,
+.character-navigation button {
+    border: 1px solid #aaa99f;
+    border-radius: 5px;
+    background: #f7f6f2;
+    padding: 12px 18px;
+    color: #252525;
+    font-family: var(--cctv-mono);
+    font-size: 11px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.cctv-channel-controls button:hover,
+.character-navigation button:hover {
+    background: #252525;
+    color: #fff;
+}
+
+.cctv-channel-info {
+    text-align: center;
+    min-width: 130px;
+}
+
+.cctv-channel-info span {
+    display: block;
+    font-family: var(--cctv-mono);
+    font-size: 10px;
+    color: #77776e;
+    margin-bottom: 8px;
+}
+
+.cctv-channel-info strong {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* =========================================
+   CONCEPT IMAGES
+   ========================================= */
+
+.cctv-concept-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 32px 0;
+}
+
+.cctv-concept-grid figure {
+    min-width: 0;
+}
+
+.cctv-page .cctv-concept-grid figure > img,
+.cctv-logo-panel {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.cctv-page .cctv-concept-grid figure > img {
+    object-fit: cover;
+}
+
+.cctv-logo-panel {
+    background: #e9e7df;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.cctv-page .cctv-logo-panel img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* =========================================
+   SHARED INTERACTIVE MODULES
+   ========================================= */
+
+.character-archive,
+.type-playground {
+    width: 100%;
+    min-width: 0;
+    margin: 32px 0;
+    background: var(--cctv-paper);
+    border: 1px solid var(--cctv-border);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.cctv-module-header,
+.cctv-module-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 18px;
+    font-family: var(--cctv-mono);
+    font-size: 10px;
+    letter-spacing: 0.035em;
+    line-height: 1.5;
+    color: #74746b;
+}
+
+.cctv-module-header {
+    border-bottom: 1px solid var(--cctv-border);
+}
+
+.cctv-module-footer {
+    border-top: 1px solid var(--cctv-border);
+}
+
+/* =========================================
+   CHARACTER ARCHIVE
+   ========================================= */
+
+.character-display {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 24px;
+    align-items: center;
+    padding: 24px;
+}
+
+.character-preview {
+    aspect-ratio: 1 / 1;
+    min-width: 0;
+    background: #f7f6f2;
+    border-radius: 5px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cctv-page .character-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.cctv-page .character-information h3 {
+    font-size: clamp(22px, 3vw, 34px);
+    margin: 14px 0;
+    font-weight: 400;
+}
+
+.cctv-page .character-information p {
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.character-navigation {
+    display: flex;
+    gap: 8px;
+    margin-top: 24px;
+}
+
+.character-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 8px;
+    padding: 0 24px 24px;
+}
+
+.character-button {
+    min-width: 0;
+    border: 1px solid transparent;
+    background: #f7f6f2;
+    border-radius: 4px;
+    padding: 8px;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.character-button:hover {
+    border-color: #aaa99f;
+}
+
+.character-button.is-active {
+    border-color: #252525;
+    background: #dedbd0;
+}
+
+.cctv-page .character-button img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+}
+
+.character-button span {
+    display: block;
+    font-family: var(--cctv-mono);
+    font-size: 9px;
+    color: #77776e;
+    margin-top: 6px;
+}
+
+/* =========================================
+   ALPHABET SPECIMEN
+   ========================================= */
+
+.cctv-alphabet-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 1px;
+    background: var(--cctv-border);
+    border: 1px solid var(--cctv-border);
+    margin: 28px 0;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.alphabet-cell {
+    background: #f7f6f2;
+    padding: 12px;
+    min-width: 0;
+    transition: background 0.2s;
+}
+
+.alphabet-cell:hover {
+    background: #e8e5dc;
+}
+
+.cctv-page .alphabet-cell img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    transition: transform 0.25s ease;
+}
+
+.alphabet-cell:hover img {
+    transform: scale(1.12) rotate(-5deg);
+}
+
+.alphabet-cell span {
+    display: block;
+    font-family: var(--cctv-mono);
+    font-size: 10px;
+    color: #77776e;
+    margin-top: 8px;
+}
+
+/* =========================================
+   TYPE PLAYGROUND
+   ========================================= */
+
+.type-preview {
+    --glyph-size: 70px;
+    --glyph-spacing: 4px;
+
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+    gap: 14px 22px;
+    min-height: 260px;
+    padding: 32px 20px;
+    background: #f7f6f2;
+}
+
+.type-word {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    gap: var(--glyph-spacing);
+}
+
+.cctv-page .type-glyph {
+    width: var(--glyph-size);
+    height: var(--glyph-size);
+    max-width: 100%;
+    object-fit: contain;
+    animation: glyph-enter 0.25s ease both;
+}
+
+@keyframes glyph-enter {
+    from {
+        opacity: 0;
+        transform: translateY(5px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.type-empty {
+    color: #99998f;
+    font-size: 13px;
+    font-family: var(--cctv-mono);
+}
+
+.type-controls {
+    padding: 24px;
+    border-top: 1px solid var(--cctv-border);
+}
+
+.type-controls > label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.cctv-page #type-input {
+    display: block;
+    width: 100%;
+    padding: 14px 16px;
+    background: #f7f6f2;
+    border: 1px solid var(--cctv-border);
+    border-radius: 4px;
+    color: #252525;
+    font-family: var(--cctv-mono);
+    font-size: 15px;
+    text-transform: uppercase;
+}
+
+.type-presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 16px 0 28px;
+}
+
+.type-presets button {
+    border: 1px solid var(--cctv-border);
+    border-radius: 20px;
+    background: transparent;
+    padding: 7px 12px;
+    font-family: var(--cctv-mono);
+    font-size: 9px;
+    color: #55554e;
+    transition: background 0.2s, color 0.2s;
+}
+
+.type-presets button:hover {
+    background: #252525;
+    color: white;
+}
+
+.type-settings {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.type-setting {
+    min-width: 0;
+}
+
+.type-setting label {
+    display: block;
+    font-family: var(--cctv-mono);
+    font-size: 10px;
+    color: #77776e;
+    margin-bottom: 12px;
+}
+
+.type-setting input {
+    display: block;
+    width: 100%;
+    accent-color: #33332e;
+}
+
+.cctv-page .cctv-small-note {
+    font-size: 12px;
+    color: #88887e;
+}
+
+/* =========================================
+   MERCHANDISE GALLERY
+   ========================================= */
+
+.cctv-application-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 16px;
+    margin: 32px 0;
+}
+
+.application-wide {
+    grid-column: 1 / -1;
+}
+
+.application-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: #eae8e0;
+    border-radius: 6px;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+}
+
+.application-wide .application-image {
+    aspect-ratio: 16 / 9;
+}
+
+.cctv-page .application-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.35s ease;
+}
+
+.application-image:hover img {
+    transform: scale(1.035);
+}
+
+/* =========================================
+   CERAMICS
+   ========================================= */
+
+.ceramic-intro {
+    padding: 32px 0 24px;
+    border-bottom: 1px solid var(--cctv-border);
+    margin-bottom: 28px;
+}
+
+.cctv-page .ceramic-intro h2 {
+    font-family: "Instrument Serif", Georgia, serif;
+    font-size: clamp(48px, 6vw, 86px);
+    font-weight: 400;
+    letter-spacing: -0.04em;
+    margin: 14px 0;
+}
+
+.cctv-page .ceramic-intro p {
+    font-size: 20px;
+    margin-bottom: 0;
+}
+
+.cctv-material-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 32px 0;
+}
+
+.cctv-material-grid > div {
+    min-width: 0;
+    padding: 20px;
+    background: var(--cctv-paper);
+    border-radius: 5px;
+}
+
+.cctv-page .cctv-material-grid h3 {
+    font-size: 19px;
+    margin: 14px 0;
+}
+
+.cctv-page .cctv-material-grid p {
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* =========================================
+   END OF RECORDING
+   ========================================= */
+
+.cctv-end-message {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 44px 20px;
+    background: #252525;
+    color: #f7f6f2;
+    border-radius: 6px;
+    margin: 36px 0;
+}
+
+.cctv-end-message span {
+    font-family: var(--cctv-mono);
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    color: #aaa99f;
+}
+
+.cctv-end-message strong {
+    font-family: "Instrument Serif", Georgia, serif;
+    font-size: clamp(40px, 5vw, 64px);
+    font-style: italic;
+    font-weight: 400;
+}
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (max-width: 1000px) {
+
+    .cctv-alphabet-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    .cctv-material-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 760px) {
+
+    .cctv-page .cctv-hero {
+        padding: 16px;
+        margin-bottom: 48px;
+    }
+
+    .cctv-monitor {
+        margin-top: 24px;
+        border-radius: 14px;
+    }
+
+    .cctv-screen {
+        border-radius: 10px;
+    }
+
+    .cctv-monitor-bottom {
+        margin-top: 12px;
+    }
+
+    .cctv-hero-top,
+    .cctv-hero-bottom {
+        font-size: 8px;
+    }
+
+    .cctv-channel-controls {
+        gap: 10px;
+    }
+
+    .cctv-channel-controls button {
+        padding: 10px;
+    }
+
+    .cctv-channel-info {
+        min-width: 100px;
+    }
+
+    .cctv-concept-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .character-display {
+        grid-template-columns: 1fr;
+        padding: 16px;
+    }
+
+    .character-preview {
+        max-height: 280px;
+    }
+
+    .character-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        padding: 0 16px 16px;
+    }
+
+    .cctv-alphabet-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .alphabet-cell {
+        padding: 8px;
+    }
+
+    .type-preview {
+        min-height: 220px;
+        padding: 20px 12px;
+    }
+
+    .cctv-page .type-glyph {
+        width: min(var(--glyph-size), 15vw);
+        height: min(var(--glyph-size), 15vw);
+    }
+
+    .type-controls {
+        padding: 16px;
+    }
+
+    .type-settings {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .cctv-application-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .application-image {
+        padding: 12px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cctv-page *,
+    .cctv-page *::before,
+    .cctv-page *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+/* Character archive — named thumbnails */
+
+.cctv-page .character-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.cctv-page .character-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 10px;
+    height: 100%;
+}
+
+.cctv-page .character-button img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    border-radius: 3px;
+}
+
+.cctv-page .character-record {
+    font-family: var(--cctv-mono);
+    font-size: 9px;
+    color: #88887e;
+    margin-top: 10px;
+}
+
+.cctv-page .character-thumbnail-name {
+    font-family: var(--font-sans, Inter, sans-serif);
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: center;
+    color: #252525;
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+
+.cctv-page .character-button.is-active {
+    background: #dedbd0;
+    border-color: #252525;
+}
+
+@media (max-width: 760px) {
+    .cctv-page .character-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .cctv-page .character-thumbnail-name {
+        font-size: 10px;
+    }
+}

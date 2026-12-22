@@ -1,52 +1,188 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Intel+One+Mono:wght@400;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="preload"
+          href="assets/fonts/inter-latin-400-normal.woff2"
+          as="font"
+          type="font/woff2"
+          crossorigin>
+
     <link rel="stylesheet" href="assets/css/style.css">
+
     <title>About — Sarah Jung</title>
     <meta name="description" content="Sarah Jung is a designer and technologist studying Computer Science and Design at Carnegie Mellon University.">
 </head>
+
 <body data-page="about">
+
     <div data-site-header></div>
 
     <main class="about">
-        <section class="about-card">
-            <p><b>HI THERE!</b></p>
-            <div class="dash-rule"></div>
-            <p><b>SARAH JUNG</b><br>
-                DESIGNER + TECHNOLOGIST<br>
-                COMPUTER SCIENCE + DESIGN @ CARNEGIE MELLON UNIVERSITY</p>
-            <div class="dash-rule"></div>
 
-            <p><b>ABOUT / 001</b> I’m Sarah Jung, a designer studying Computer Science and Design at Carnegie Mellon University. I’m interested in creating thoughtful and engaging experiences at the intersection of design, technology, and people. My work moves between interaction design, creative coding, visual communication, and physical making, with a focus on making technology feel more playful, intuitive, and human.</p>
+        <!-- LEFT: Personal record -->
 
-            <p class="gap"><b>PROCESS / 002</b> I like working across both concept and execution—from researching how people interact with something to prototyping, coding, testing, and refining the final experience. I enjoy experimenting across mediums and letting the process shape where an idea ultimately goes.</p>
+        <div class="about-visual">
 
-            <p class="gap"><b>OFF THE CLOCK / 003</b> When I’m not designing or coding, I’m probably taking photos, exploring somewhere new, collecting little pieces of visual inspiration, or finding my next creative project.</p>
+            <figure class="about-record">
 
-            <div class="dash-rule"></div>
-            <p><b>THANKS FOR STOPPING BY :)</b><br>
-                ITEMS: IDEAS / EXPERIMENTS / EXPERIENCES<br>
-                STATUS: ALWAYS IN PROGRESS</p>
+                <div class="about-record__header">
+                    <span>PERSONAL RECORD</span>
+                    <span>NO. 001</span>
+                </div>
+
+                <div class="about-record__photo">
+                    <img
+                        src="assets/images/about/sarah.jpg"
+                        alt="Sarah Jung smiling in front of a wall of pinned photos and a hanging plant"
+                    >
+                </div>
+
+                <div class="about-record__identity">
+                    <span>SARAH JUNG</span>
+                    <span>EST. 2008</span>
+                </div>
+
+                <div class="about-record__rule"></div>
+
+                <div class="about-record__details">
+
+                    <div class="about-record__row">
+                        <span>BASED IN</span>
+                        <span>PITTSBURGH, PA</span>
+                    </div>
+
+                    <div class="about-record__row">
+                        <span>FIELD</span>
+                        <span>DESIGN + CS</span>
+                    </div>
+
+                    <div class="about-record__row">
+                        <span>STATUS</span>
+                        <span>ALWAYS MAKING</span>
+                    </div>
+
+                </div>
+
+                <div class="about-record__rule"></div>
+
+                <div class="about-record__barcode"
+                     aria-hidden="true">
+                </div>
+
+                <div class="about-record__serial">
+                    0 2008 2026 0001
+                </div>
+
+            </figure>
+
+            
+        </div>
+
+        <!-- RIGHT: Introduction -->
+
+        <section class="about-content">
+
+            <p class="about-eyebrow">
+                A LITTLE ABOUT ME / 001
+            </p>
+
+            <h1 class="about-title">
+                Hi, I'm <em>Sarah.</em>
+            </h1>
+
+            <p class="about-intro">
+                I'm a designer and technologist studying
+                Computer Science and Design at Carnegie
+                Mellon University. I'm interested in the
+                intersection of design, technology, and
+                people, and how we can make everyday
+                experiences feel more human.
+            </p>
+
+            <div class="about-section">
+
+                <h2>01 / WHAT I DO</h2>
+
+                <p>
+                    My work moves between interaction design,
+                    visual communication, creative coding,
+                    and physical making. I enjoy bringing
+                    ideas to life through both design and
+                    development, creating experiences that
+                    are thoughtful, intuitive, and playful.
+                </p>
+
+            </div>
+
+            <div class="about-section">
+
+                <h2>02 / HOW I THINK</h2>
+
+                <p>
+                    I like working across both concept and
+                    execution, from researching how people
+                    interact with something to prototyping,
+                    coding, and refining the final experience.
+                    I enjoy experimenting across mediums and
+                    letting the process shape where an idea goes.
+                </p>
+
+            </div>
+
+            <div class="about-section">
+
+                <h2>03 / OFF THE CLOCK</h2>
+
+                <p>
+                    When I'm not designing or coding, I'm
+                    probably taking photos, exploring somewhere
+                    new, collecting little pieces of visual
+                    inspiration, or finding my next creative
+                    project.
+                </p>
+
+            </div>
+
+            <!-- Contact -->
+
+            <div class="about-contact">
+
+                <p class="about-contact__label">
+                    LET'S CONNECT
+                </p>
+
+                <div class="about-links">
+
+                    <a href="mailto:sarah.jung0521@gmail.com">
+                        Email
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/sarah-jung-7b2b022ba/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        LinkedIn
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                    
+
+                </div>
+
+            </div>
+
         </section>
 
-        <figure class="polaroid">
-            <!-- Swap in a full-resolution photo at the same path -->
-            <img src="assets/images/about/sarah.jpg" alt="Sarah Jung smiling in front of a wall of pinned photos and a hanging plant">
-            <span class="tape tape--tl" aria-hidden="true"></span>
-            <span class="tape tape--tr" aria-hidden="true"></span>
-            <span class="tape tape--bl" aria-hidden="true"></span>
-            <span class="tape tape--br" aria-hidden="true"></span>
-        </figure>
     </main>
 
     <div data-site-footer></div>
 
     <script src="assets/js/site.js"></script>
+
 </body>
 </html>

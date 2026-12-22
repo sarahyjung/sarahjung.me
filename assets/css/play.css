@@ -1,0 +1,536 @@
+
+/* =========================================
+   PLAY — CREATIVE ARCHIVE
+========================================= */
+
+.play-page {
+    background: #f7f6f2;
+    color: #191919;
+}
+
+.play-main {
+    --play-line: #dcdcd5;
+    --play-muted: #777770;
+
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 clamp(24px, 5vw, 80px) 100px;
+    box-sizing: border-box;
+}
+
+.play-main *,
+.play-lightbox * {
+    box-sizing: border-box;
+}
+
+
+/* INTRODUCTION */
+
+.play-intro {
+    padding: 85px 0 70px;
+}
+
+.play-kicker,
+.play-gallery-header,
+.lightbox-header,
+.lightbox-hint,
+#lightbox-counter {
+    font-family: var(
+        --font-mono,
+        "Intel One Mono",
+        monospace
+    );
+
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+}
+
+.play-kicker {
+    color: var(--play-muted);
+}
+
+.play-intro h1 {
+    font-family: var(--font-sans, Inter, sans-serif);
+    font-size: clamp(64px, 8vw, 112px);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -0.065em;
+    margin: 22px 0;
+}
+
+.play-intro h1 em {
+    font-family: var(
+        --font-serif,
+        "Instrument Serif",
+        Georgia,
+        serif
+    );
+
+    font-weight: 400;
+}
+
+.play-intro p {
+    max-width: 530px;
+    font-size: 16px;
+    line-height: 1.75;
+    color: #777770;
+    margin: 0;
+}
+
+
+/* GALLERY HEADER */
+
+.play-gallery-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+    margin-bottom: 22px;
+    border-top: 1px dashed var(--play-line);
+    color: var(--play-muted);
+}
+
+
+/* MASONRY GALLERY */
+
+.play-gallery {
+    column-count: 3;
+    column-gap: 18px;
+}
+
+.play-card {
+    display: inline-block;
+    width: 100%;
+    margin: 0 0 30px;
+    padding: 0;
+    border: none;
+    background: none;
+    color: inherit;
+    text-align: left;
+    font-family: inherit;
+    cursor: pointer;
+    break-inside: avoid;
+    vertical-align: top;
+}
+
+.play-card-media {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background: #eae9e3;
+    border-radius: 2px;
+}
+
+.play-card-media img,
+.play-card-media video {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.5s ease;
+}
+
+.play-card:hover .play-card-media img,
+.play-card:hover .play-card-media video {
+    transform: scale(1.025);
+}
+
+.play-card:hover .play-card-arrow {
+    transform: translate(2px, -2px);
+}
+
+.play-card:focus-visible {
+    outline: 2px solid #191919;
+    outline-offset: 5px;
+}
+
+
+/* ARTWORK CAPTIONS */
+
+.play-card-caption {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding-top: 12px;
+}
+
+.play-card-info {
+    min-width: 0;
+}
+
+.play-card-title {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.play-card-tag {
+    display: inline-block;
+    border: 1px solid #c9c8c0;
+    border-radius: 30px;
+    padding: 4px 9px;
+    font-size: 9px;
+    line-height: 1.3;
+    letter-spacing: 0.025em;
+    text-transform: uppercase;
+    color: #66665f;
+}
+
+.play-card-arrow {
+    font-size: 17px;
+    transition: transform 0.2s ease;
+}
+
+.play-video-label {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    background: rgba(25, 25, 25, 0.75);
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-family: monospace;
+    font-size: 10px;
+    pointer-events: none;
+}
+
+
+/* FULL-SCREEN LIGHTBOX */
+
+.play-lightbox {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    padding: 0;
+    margin: 0;
+    border: none;
+    background: #f7f6f2;
+    color: #191919;
+    overflow: auto;
+    z-index: 9999;
+}
+
+.play-lightbox[open] {
+    display: flex;
+    flex-direction: column;
+    animation: gallery-enter 0.25s ease;
+}
+
+.play-lightbox::backdrop {
+    background: #f7f6f2;
+}
+
+body.play-gallery-open {
+    overflow: hidden;
+}
+
+@keyframes gallery-enter {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+
+/* LIGHTBOX HEADER */
+
+.lightbox-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px clamp(20px, 4vw, 60px);
+    color: #777770;
+}
+
+.lightbox-close {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: none;
+    border: none;
+    color: #777770;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 11px;
+}
+
+.close-symbol {
+    font-family: Inter, sans-serif;
+    font-size: 32px;
+    font-weight: 300;
+    line-height: 1;
+    color: #191919;
+}
+
+
+/* ARTWORK DISPLAY */
+
+.lightbox-body {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 50px minmax(0, 1fr) 50px;
+    align-items: center;
+    gap: 24px;
+    padding: 10px clamp(20px, 4vw, 60px);
+}
+
+.lightbox-content {
+    width: 100%;
+    max-width: 1200px;
+    min-width: 0;
+    margin: 0 auto;
+}
+
+.lightbox-media {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: min(68dvh, 850px);
+}
+
+.lightbox-media img,
+.lightbox-media video {
+    display: block;
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    animation: artwork-enter 0.25s ease;
+}
+
+@keyframes artwork-enter {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* LIGHTBOX CONTROLS */
+
+.lightbox-arrow {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #eae9e3;
+    color: #777770;
+    font-family: Arial, sans-serif;
+    font-size: 28px;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    transition: background 0.2s, color 0.2s;
+}
+
+.lightbox-arrow:hover {
+    background: #191919;
+    color: #fff;
+}
+
+.lightbox-next {
+    justify-self: end;
+}
+
+.lightbox-caption {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 22px 0;
+}
+
+.lightbox-caption h2 {
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    margin: 0 0 6px;
+}
+
+.lightbox-caption p {
+    font-size: 13px;
+    color: #777770;
+    margin: 0;
+}
+
+#lightbox-counter {
+    color: #777770;
+    white-space: nowrap;
+}
+
+.lightbox-hint {
+    text-align: center;
+    color: #999990;
+    padding: 12px 20px 26px;
+}
+
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+
+    .play-gallery {
+        column-count: 2;
+        column-gap: 16px;
+    }
+
+    .play-intro {
+        padding: 65px 0 50px;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .play-main {
+        padding: 0 20px 60px;
+    }
+
+    .play-intro {
+        padding: 45px 0;
+    }
+
+    .play-intro h1 {
+        font-size: clamp(48px, 12vw, 72px);
+    }
+
+    .play-intro p {
+        font-size: 14px;
+    }
+
+    .play-gallery {
+        column-count: 1;
+    }
+
+    .play-card {
+        margin-bottom: 24px;
+    }
+
+    .lightbox-header {
+        padding: 20px;
+    }
+
+    .lightbox-body {
+        grid-template-columns: 32px minmax(0, 1fr) 32px;
+        gap: 6px;
+        padding: 0 8px;
+    }
+
+    .lightbox-arrow {
+        width: 32px;
+        height: 32px;
+        font-size: 22px;
+    }
+
+    .lightbox-media {
+        height: 58dvh;
+    }
+
+    .lightbox-caption h2 {
+        font-size: 15px;
+    }
+
+    .lightbox-caption p {
+        font-size: 12px;
+    }
+
+    .lightbox-hint {
+        display: none;
+    }
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .play-page *,
+    .play-lightbox * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* Minimal artwork gallery */
+
+.play-card-caption {
+    display: none;
+}
+
+.play-card {
+    margin-bottom: 18px;
+}
+
+.play-gallery {
+    column-gap: 18px;
+}
+
+.play-card-media {
+    border-radius: 0;
+}
+
+@media (max-width: 600px) {
+    .play-card {
+        margin-bottom: 12px;
+    }
+}
+.play-intro h1 {
+    font-size: clamp(44px, 5vw, 72px);
+    font-weight: 400;
+    letter-spacing: -0.055em;
+    line-height: 1.1;
+}
+
+.play-intro h1 em {
+    font-family: "Instrument Serif", Georgia, serif;
+    font-weight: 400;
+}
+/* Match Work page introduction */
+
+.play-intro {
+    padding: 80px 0 44px;
+    margin: 0;
+}
+
+.play-intro h1 {
+    font-size: clamp(44px, 5vw, 64px);
+    font-weight: 400;
+    letter-spacing: -0.055em;
+    line-height: 1.1;
+    margin: 0 0 24px;
+}
+
+.play-intro h1 em {
+    font-family: "Instrument Serif", Georgia, serif;
+    font-weight: 400;
+}
+
+.play-intro p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #777770;
+    max-width: 700px;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .play-intro {
+        padding: 48px 0 32px;
+    }
+}

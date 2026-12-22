@@ -1,28 +1,58 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Intel+One+Mono:wght@400;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="preload"
+          href="assets/fonts/inter-latin-400-normal.woff2"
+          as="font"
+          type="font/woff2"
+          crossorigin>
+
     <link rel="stylesheet" href="assets/css/style.css">
+
     <title>Work — Sarah Jung</title>
-    <meta name="description" content="Selected design work by Sarah Jung. Coming soon.">
+
+    <meta name="description"
+          content="Selected projects by Sarah Jung across design, technology, and human interaction.">
 </head>
+
 <body data-page="work">
+
     <div data-site-header></div>
 
-    <main class="coming-soon">
-        <!-- Replace this section with your work grid when it's ready -->
-        <h1 class="typing typing--mono" data-typing data-speed="90">in construction.. coming soon</h1>
-        <p>IN THE MEANTIME, VISIT <a href="play.html">02 PLAY</a> OR <a href="about.html">03 ABOUT</a>.</p>
+    <main class="work-page">
+
+        <div class="page-intro">
+            <h1>Selected <em>work.</em></h1>
+            <p>
+                Exploring the intersection of design,
+                technology, and human experience.
+            </p>
+        </div>
+
+        <div class="work-grid" data-work-grid></div>
+
+        <div class="coming-soon coming-soon--inline"
+             data-work-empty hidden>
+            <p>Currently curating my projects.</p>
+            <p>
+                In the meantime, explore my
+                <a href="play.html">creative experiments</a>.
+            </p>
+        </div>
+
     </main>
 
     <div data-site-footer></div>
 
     <script src="assets/js/site.js"></script>
-    <script src="assets/js/typing.js"></script>
+    <script src="assets/data/projects.js?v=3"></script>
+    <script src="assets/js/work.js?v=3"></script>
+
 </body>
 </html>
