@@ -771,7 +771,7 @@ __intro {
 }
 
 /* --- Receipt printer --- */
-.receipt {.hero
+.receipt {
     width: 100%;
     display: flex;
     flex-direction: column;

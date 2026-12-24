@@ -1,0 +1,1146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Whispers Archive — Sarah Jung</title>
+
+    <meta name="description"
+          content="An interactive ceramic installation exploring emotional expression through NFC technology and digital experiences.">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/case-study.css">
+    <link rel="stylesheet" href="assets/css/whispers.css?v=1">
+
+</head>
+
+<body data-page="work" class="case-page whispers-page">
+
+    <div data-site-header></div>
+
+    <main class="case-study">
+
+        <!-- PROJECT HEADER -->
+
+        <header class="case-header">
+
+            <a href="work.html" class="case-back">
+                ← Back to work
+            </a>
+
+            <div class="case-kicker">
+                004 / INTERACTIVE INSTALLATION / 2025
+            </div>
+
+            <h1>Whispers <em>Archive</em></h1>
+
+            <p class="case-headline">
+                Giving physical form to the things
+                we leave unsaid.
+            </p>
+
+            <p class="case-introduction">
+                An interactive ceramic installation exploring
+                vulnerability, emotional expression, and the
+                circulation of secrets through physical objects
+                and digital experiences.
+            </p>
+
+            <div class="case-tags">
+                <span>Interaction Design</span>
+                <span>Creative Coding</span>
+                <span>Physical Computing</span>
+                <span>Installation Art</span>
+            </div>
+
+            <div class="case-details">
+
+                <div>
+                    <span class="case-label">PROJECT TYPE</span>
+                    <p>Independent interactive installation</p>
+                </div>
+
+                <div>
+                    <span class="case-label">TIMELINE</span>
+                    <p>2025</p>
+                </div>
+
+                <div>
+                    <span class="case-label">ROLE</span>
+                    <p>
+                        Interaction Designer<br>
+                        Creative Developer<br>
+                        Ceramic Artist
+                    </p>
+                </div>
+
+                <div>
+                    <span class="case-label">TOOLS & MATERIALS</span>
+                    <p>
+                        Armstone clay, glaze<br>
+                        NFC chips<br>
+                        HTML, CSS, JavaScript
+                    </p>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- FULL DEMONSTRATION VIDEO -->
+
+        <figure class="case-hero whispers-hero">
+
+            <video
+                controls
+                playsinline
+                preload="metadata">
+
+                <source
+                    src="assets/images/work/whispers/hero.mp4"
+                    type="video/mp4">
+
+            </video>
+
+            <figcaption>
+                Full project demonstration, including the
+                physical installation, NFC activation, and
+                three interactive digital experiences.
+            </figcaption>
+
+        </figure>
+
+
+        <div class="case-layout">
+
+            <!-- SIDEBAR -->
+
+            <aside class="case-sidebar">
+
+                <nav aria-label="Case study contents">
+
+                    <p class="case-label">CONTENTS</p>
+
+                    <a href="#concept">Concept</a>
+                    <a href="#installation">Physical installation</a>
+                    <a href="#interaction">NFC interaction</a>
+                    <a href="#experiences">Digital experiences</a>
+                    <a href="#development">Creative development</a>
+                    <a href="#reflection">Reflection</a>
+
+                </nav>
+
+            </aside>
+
+
+            <article class="case-content">
+
+
+                <!-- 01 / CONCEPT -->
+
+                <section class="case-section" id="concept">
+
+                    <div class="case-section-label">
+                        01 / CONCEPT
+                    </div>
+
+                    <h2>The circulation of secrets.</h2>
+
+                    <p>
+                        Whispers Archive began with an observation
+                        of how secrets circulate within social
+                        groups. Information is exchanged quietly,
+                        passed between individuals, and sometimes
+                        finds its way back to the person who
+                        originally shared it.
+                    </p>
+
+                    <p>
+                        I wanted to translate this invisible
+                        exchange into a physical experience,
+                        exploring how personal thoughts can move
+                        between private expression and collective
+                        participation.
+                    </p>
+
+                    <div class="whispers-concept-layout">
+
+                        <figure class="whispers-cycle">
+
+                            <svg
+                                viewBox="0 0 400 400"
+                                xmlns="http://www.w3.org/2000/svg"
+                                role="img"
+                                aria-label="Conceptual diagram of secrets circulating between five individuals">
+
+                                <defs>
+
+                                    <marker
+                                        id="whisper-arrow"
+                                        markerWidth="8"
+                                        markerHeight="8"
+                                        refX="6"
+                                        refY="4"
+                                        orient="auto">
+
+                                        <path
+                                            d="M0 0 L7 4 L0 8"
+                                            fill="none"
+                                            stroke="#a29ba9"
+                                            stroke-width="1.2"/>
+
+                                    </marker>
+
+                                </defs>
+
+                                <g
+                                    fill="none"
+                                    stroke="#a29ba9"
+                                    stroke-width="1.3"
+                                    marker-end="url(#whisper-arrow)">
+
+                                    <path d="M231 74 A130 130 0 0 1 314 137"/>
+                                    <path d="M330 196 A130 130 0 0 1 283 300"/>
+                                    <path d="M234 326 A130 130 0 0 1 166 326"/>
+                                    <path d="M117 300 A130 130 0 0 1 70 196"/>
+                                    <path d="M86 137 A130 130 0 0 1 169 74"/>
+
+                                </g>
+
+                                <circle cx="200" cy="70" r="24" fill="#48787d"/>
+                                <circle cx="324" cy="160" r="24" fill="#293b61"/>
+                                <circle cx="277" cy="305" r="24" fill="#62466f"/>
+                                <circle cx="123" cy="305" r="24" fill="#a49bbd"/>
+                                <circle cx="76" cy="160" r="24" fill="#ad6860"/>
+
+                                <g
+                                    font-family="Inter, sans-serif"
+                                    text-anchor="middle">
+
+                                    <text
+                                        x="200"
+                                        y="184"
+                                        font-size="10"
+                                        letter-spacing="2"
+                                        fill="#777770">
+
+                                        THE CIRCULATION
+
+                                    </text>
+
+                                    <text
+                                        x="200"
+                                        y="215"
+                                        font-size="26"
+                                        font-weight="500"
+                                        fill="#41364e">
+
+                                        of secrets
+
+                                    </text>
+
+                                    <text
+                                        x="200"
+                                        y="242"
+                                        font-size="12"
+                                        fill="#777770">
+
+                                        Private → Collective
+
+                                    </text>
+
+                                </g>
+
+                            </svg>
+
+                            <figcaption>
+                                Conceptual representation of
+                                information circulating between
+                                individuals.
+                            </figcaption>
+
+                        </figure>
+
+                        <div class="whispers-concept-copy">
+
+                            <span class="case-label">
+                                CONCEPTUAL FRAMEWORK
+                            </span>
+
+                            <h3>
+                                Private thoughts.<br>
+                                Collective experiences.
+                            </h3>
+
+                            <p>
+                                The circular arrangement represents
+                                communication as a continuous
+                                exchange rather than a linear
+                                transmission of information.
+                            </p>
+
+                            <p>
+                                Each individual becomes both a
+                                recipient and a potential contributor
+                                to the larger conversation.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="whispers-question">
+
+                        <span class="case-label">
+                            DESIGN QUESTION
+                        </span>
+
+                        <h3>
+                            How might a physical object become
+                            an interface for expressing thoughts
+                            that are difficult to communicate openly?
+                        </h3>
+
+                    </div>
+
+                </section>
+
+
+                <!-- 02 / PHYSICAL INSTALLATION -->
+
+                <section class="case-section" id="installation">
+
+                    <div class="case-section-label">
+                        02 / PHYSICAL INSTALLATION
+                    </div>
+
+                    <h2>Giving emotion a physical form.</h2>
+
+                    <div class="whispers-installation-layout">
+
+                        <figure class="whispers-photo-gallery">
+
+                            <img
+                                class="whispers-front-photo"
+                                src="assets/images/work/whispers/ceramics-front.webp"
+                                alt="Front view of five individually glazed ceramic heads"
+                                loading="lazy">
+
+                            <div class="whispers-photo-pair">
+
+                                <img
+                                    src="assets/images/work/whispers/ceramics-top.webp"
+                                    alt="Overhead view of the circular ceramic arrangement"
+                                    loading="lazy">
+
+                                <img
+                                    src="assets/images/work/whispers/ceramics-perspective.webp"
+                                    alt="Perspective view of the ceramic installation"
+                                    loading="lazy">
+
+                            </div>
+
+                            <figcaption>
+                                Front, overhead, and perspective
+                                documentation of the installation.
+                            </figcaption>
+
+                        </figure>
+
+                        <div class="whispers-installation-copy">
+
+                            <p>
+                                Five individually sculpted ceramic
+                                heads form a circular arrangement,
+                                mirroring the way secrets travel
+                                through social groups.
+                            </p>
+
+                            <p>
+                                Variations in facial expression,
+                                gesture, and glaze distinguish
+                                each figure while maintaining
+                                a shared visual identity.
+                            </p>
+
+                            <p>
+                                Three of the heads contain NFC
+                                chips that connect the physical
+                                sculpture to separate interactive
+                                websites.
+                            </p>
+
+                            <div class="whispers-materials">
+
+                                <div>
+                                    <span class="case-label">
+                                        MATERIALS
+                                    </span>
+
+                                    <p>Armstone clay, glaze, NFC chips</p>
+                                </div>
+
+                                <div>
+                                    <span class="case-label">
+                                        DIMENSIONS
+                                    </span>
+
+                                    <p>8 × 7 × 3 in</p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="whispers-glaze-palette">
+
+                        <div style="--glaze:#48787d"></div>
+                        <div style="--glaze:#293b61"></div>
+                        <div style="--glaze:#62466f"></div>
+                        <div style="--glaze:#a49bbd"></div>
+                        <div style="--glaze:#ad6860"></div>
+
+                    </div>
+
+                    <p class="whispers-small-note">
+                        Visual palette inspired by the five
+                        ceramic glazes.
+                    </p>
+
+                </section>
+
+
+                <!-- 03 / NFC INTERACTION -->
+
+                <section class="case-section" id="interaction">
+
+                    <div class="case-section-label">
+                        03 / PHYSICAL–DIGITAL INTERACTION
+                    </div>
+
+                    <h2>Beyond the physical object.</h2>
+
+                    <p>
+                        Rather than presenting the sculpture
+                        as a static object, I incorporated
+                        near-field communication technology
+                        to create a connection between the
+                        installation and the viewer's smartphone.
+                    </p>
+
+                    <p>
+                        NFC tags act as entry points into
+                        browser-based experiences, allowing
+                        visitors to interact with the artwork
+                        through a familiar personal device.
+                    </p>
+
+
+                    <!-- INTERACTION FLOW -->
+
+                    <div class="whispers-flow">
+
+                        <div class="whispers-flow-step">
+
+                            <span class="case-label">01 / ENCOUNTER</span>
+
+                            <svg viewBox="0 0 100 100"
+                                 aria-hidden="true">
+
+                                <g fill="none"
+                                   stroke="currentColor"
+                                   stroke-width="1.6">
+
+                                    <ellipse cx="50" cy="45" rx="24" ry="30"/>
+                                    <path d="M27 36 Q50 5 73 36"/>
+                                    <path d="M36 43 h8 M56 43 h8"/>
+                                    <path d="M50 46 l-4 10 h6"/>
+                                    <path d="M41 63 Q50 68 59 63"/>
+                                    <path d="M22 82 h56"/>
+
+                                </g>
+
+                            </svg>
+
+                            <h3>Encounter</h3>
+
+                            <p>Approach the ceramic installation.</p>
+
+                        </div>
+
+                        <div class="whispers-flow-arrow">→</div>
+
+                        <div class="whispers-flow-step">
+
+                            <span class="case-label">02 / ACTIVATE</span>
+
+                            <svg viewBox="0 0 100 100"
+                                 aria-hidden="true">
+
+                                <g fill="none"
+                                   stroke="currentColor"
+                                   stroke-width="1.6">
+
+                                    <rect x="12" y="31"
+                                          width="34" height="38" rx="4"/>
+
+                                    <rect x="19" y="38"
+                                          width="20" height="24" rx="2"/>
+
+                                    <path d="M53 41 Q66 50 53 59"/>
+                                    <path d="M63 32 Q85 50 63 68"/>
+                                    <path d="M73 23 Q104 50 73 77"/>
+
+                                </g>
+
+                            </svg>
+
+                            <h3>Activate</h3>
+
+                            <p>Bring a compatible phone near an NFC tag.</p>
+
+                        </div>
+
+                        <div class="whispers-flow-arrow">→</div>
+
+                        <div class="whispers-flow-step">
+
+                            <span class="case-label">03 / TRANSITION</span>
+
+                            <svg viewBox="0 0 100 100"
+                                 aria-hidden="true">
+
+                                <g fill="none"
+                                   stroke="currentColor"
+                                   stroke-width="1.6">
+
+                                    <rect x="27" y="8"
+                                          width="46" height="84" rx="8"/>
+
+                                    <rect x="33" y="22"
+                                          width="34" height="54" rx="2"/>
+
+                                    <path d="M43 15 h14 M43 84 h14"/>
+                                    <path d="M39 34 h22 M39 41 h17"/>
+                                    <rect x="39" y="51"
+                                          width="22" height="13" rx="2"/>
+
+                                </g>
+
+                            </svg>
+
+                            <h3>Transition</h3>
+
+                            <p>Open the corresponding digital experience.</p>
+
+                        </div>
+
+                        <div class="whispers-flow-arrow">→</div>
+
+                        <div class="whispers-flow-step">
+
+                            <span class="case-label">04 / PARTICIPATE</span>
+
+                            <svg viewBox="0 0 100 100"
+                                 aria-hidden="true">
+
+                                <g fill="none"
+                                   stroke="currentColor"
+                                   stroke-width="1.6">
+
+                                    <path d="M14 19 h72 v49 H48 L29 84 V68 H14Z"/>
+                                    <path d="M29 35 h42 M29 44 h34 M29 53 h24"/>
+
+                                </g>
+
+                            </svg>
+
+                            <h3>Participate</h3>
+
+                            <p>Discover, express, or release a personal thought.</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="whispers-technical-note">
+
+                        <span class="case-label">
+                            IMPLEMENTATION
+                        </span>
+
+                        <p>
+                            Each NFC tag directs the visitor
+                            to a corresponding website.
+                            The interaction takes place in
+                            the mobile browser without requiring
+                            a dedicated application.
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- 04 / DIGITAL EXPERIENCES -->
+
+                
+                <section class="case-section" id="experiences">
+
+                    <div class="case-section-label">
+                        03 / DIGITAL EXPERIENCES
+                    </div>
+
+                    <h2>Three ways to be heard.</h2>
+
+                    <p>
+                        Each NFC-enabled ceramic head acts as a physical
+                        gateway into a different digital experience.
+                        Together, the three websites explore different
+                        ways of expressing, interpreting, and releasing
+                        thoughts that are difficult to communicate aloud.
+                    </p>
+
+                    <div class="whisper-experience-grid">
+
+                        <!-- EXPERIENCE 01 -->
+                        <article class="whisper-experience">
+
+                            <div class="whisper-browser">
+                                <div class="whisper-browser-bar">
+                                    <span>01 / CONFESS</span>
+                                    <a href="experiences/whispers-archive/"
+                                    target="_blank"
+                                    rel="noopener">
+                                        ↗
+                                    </a>
+                                </div>
+
+                                <iframe
+                                    src="experiences/whispers-archive/index.html"
+                                    title="Whispers Archive interactive demo"
+                                    loading="lazy">
+                                </iframe>
+                            </div>
+
+                            <div class="whisper-experience-info">
+                                <span class="case-label">01 / CONNECTION</span>
+
+                                <h3>Whispers Archive</h3>
+
+                                <p>
+                                    An intimate space to discover anonymous
+                                    thoughts and contribute a whisper of
+                                    your own. The unfolding paper interaction
+                                    evokes the feeling of receiving a
+                                    private message.
+                                </p>
+
+                                <a class="whisper-launch"
+                                href="experiences/whispers-archive/"
+                                target="_blank"
+                                rel="noopener">
+                                    Try the experience ↗
+                                </a>
+                            </div>
+
+                        </article>
+
+                        <!-- EXPERIENCE 02 -->
+                        <article class="whisper-experience">
+
+                            <div class="whisper-browser">
+                                <div class="whisper-browser-bar">
+                                    <span>02 / INTERPRET</span>
+                                    <a href="experiences/soundtrack/"
+                                    target="_blank"
+                                    rel="noopener">
+                                        ↗
+                                    </a>
+                                </div>
+
+                                <iframe
+                                    src="experiences/soundtrack/index.html"
+                                    title="Soundtrack to My Secret interactive demo"
+                                    loading="lazy">
+                                </iframe>
+                            </div>
+
+                            <div class="whisper-experience-info">
+                                <span class="case-label">02 / INTERPRETATION</span>
+
+                                <h3>Soundtrack to My Secret</h3>
+
+                                <p>
+                                    An exploration of music as an alternative
+                                    language for emotional expression.
+                                    Visitors receive a song and poetic
+                                    reflection from a curated collection
+                                    after entering a secret.
+                                </p>
+
+                                <a class="whisper-launch"
+                                href="experiences/soundtrack/"
+                                target="_blank"
+                                rel="noopener">
+                                    Try the experience ↗
+                                </a>
+                            </div>
+
+                        </article>
+
+                        <!-- EXPERIENCE 03 -->
+                        <article class="whisper-experience">
+
+                            <div class="whisper-browser">
+                                <div class="whisper-browser-bar">
+                                    <span>03 / RELEASE</span>
+                                    <a href="experiences/air-it-out/"
+                                    target="_blank"
+                                    rel="noopener">
+                                        ↗
+                                    </a>
+                                </div>
+
+                                <iframe
+                                    src="experiences/air-it-out/index.html"
+                                    title="Air It Out interactive demo"
+                                    loading="lazy">
+                                </iframe>
+                            </div>
+
+                            <div class="whisper-experience-info">
+                                <span class="case-label">03 / REFLECTION</span>
+
+                                <h3>Air It Out</h3>
+
+                                <p>
+                                    A digital ritual for letting go.
+                                    Written worries transform into glowing
+                                    bubbles that gradually float away,
+                                    translating an abstract emotional
+                                    experience into a tangible interaction.
+                                </p>
+
+                                <a class="whisper-launch"
+                                href="experiences/air-it-out/"
+                                target="_blank"
+                                rel="noopener">
+                                    Try the experience ↗
+                                </a>
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <p class="whisper-demo-note">
+                        INTERACTIVE PROTOTYPES — Scroll within each preview
+                        or open the full experience in a separate tab.
+                    </p>
+
+                </section>
+
+
+                <!-- 05 / DEVELOPMENT -->
+
+                <section class="case-section" id="development">
+
+                    <div class="case-section-label">
+                        05 / CREATIVE DEVELOPMENT
+                    </div>
+
+                    <h2>Designing interaction through code.</h2>
+
+                    <p>
+                        The digital component consists of
+                        three browser-based experiences
+                        developed using HTML, CSS, and
+                        JavaScript.
+                    </p>
+
+                    <p>
+                        Rather than relying on a single
+                        interaction pattern, each website
+                        uses a different relationship between
+                        input, visual feedback, and emotional
+                        expression.
+                    </p>
+
+                    <div class="whispers-logic-table">
+
+                        <div class="whispers-logic-row logic-header">
+
+                            <span>EXPERIENCE</span>
+                            <span>INPUT</span>
+                            <span>RESPONSE</span>
+
+                        </div>
+
+                        <div class="whispers-logic-row">
+
+                            <strong>Whispers Archive</strong>
+                            <span>Reveal or submit a thought</span>
+                            <span>Confession discovery</span>
+
+                        </div>
+
+                        <div class="whispers-logic-row">
+
+                            <strong>Soundtrack to My Secret</strong>
+                            <span>Enter a personal thought</span>
+                            <span>Musical association</span>
+
+                        </div>
+
+                        <div class="whispers-logic-row">
+
+                            <strong>Air It Out</strong>
+                            <span>Write a worry</span>
+                            <span>Animated visual release</span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SYSTEM ARCHITECTURE -->
+
+                    <h3>Connecting the physical and digital systems</h3>
+
+                    <div class="whispers-architecture">
+
+                        <div class="architecture-node">
+
+                            <span>PHYSICAL LAYER</span>
+                            <strong>Ceramic installation</strong>
+                            <small>Five sculpted heads</small>
+
+                        </div>
+
+                        <div class="architecture-connector"></div>
+
+                        <div class="architecture-node">
+
+                            <span>CONNECTION LAYER</span>
+                            <strong>NFC tags</strong>
+                            <small>Three digital entry points</small>
+
+                        </div>
+
+                        <div class="architecture-connector"></div>
+
+                        <div class="architecture-node">
+
+                            <span>INTERFACE LAYER</span>
+                            <strong>Mobile browser</strong>
+                            <small>No dedicated app required</small>
+
+                        </div>
+
+                        <div class="architecture-branches">
+
+                            <div>Whispers Archive</div>
+                            <div>Soundtrack to My Secret</div>
+                            <div>Air It Out</div>
+
+                        </div>
+
+                    </div>
+
+                    <p>
+                        The physical installation establishes
+                        the conceptual context, while the
+                        browser-based interfaces extend the
+                        artwork into a participatory experience.
+                        Together, these layers allow the
+                        sculpture to function as both an
+                        expressive object and an interface.
+                    </p>
+
+                    <div class="whispers-technical-note">
+
+                        <span class="case-label">
+                            PROTOTYPE CONSIDERATIONS
+                        </span>
+
+                        <p>
+                            A publicly shared version of these
+                            experiences would require additional
+                            consideration of data storage,
+                            informed consent, privacy, and
+                            moderation, particularly when
+                            inviting personal disclosures.
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- 06 / REFLECTION -->
+
+                <section class="case-section" id="reflection">
+
+                    <div class="case-section-label">
+                        06 / REFLECTION
+                    </div>
+
+                    <h2>Designing beyond the screen.</h2>
+
+                    <p>
+                        Whispers Archive expanded my understanding
+                        of what an interface could be. Rather
+                        than beginning with a screen, I began
+                        with a physical object and considered
+                        how its material qualities, spatial
+                        arrangement, and emotional associations
+                        could inform a digital experience.
+                    </p>
+
+                    <p>
+                        Working across ceramics, NFC technology,
+                        and front-end development allowed me
+                        to explore how traditional art-making
+                        and computational interaction can
+                        complement one another.
+                    </p>
+
+                    <p>
+                        If I were to continue developing this
+                        project, I would explore how visitors
+                        interpret the transition between
+                        physical and digital spaces, as well
+                        as more privacy-conscious approaches
+                        to collective participation and
+                        emotional expression.
+                    </p>
+
+                    <div class="whispers-closing">
+
+                        <span>WHISPERS ARCHIVE / 2025</span>
+
+                        <h3>
+                            From the things<br>
+                            we leave unsaid.
+                        </h3>
+
+                        <p>
+                            To the experiences we share.
+                        </p>
+
+                        <div class="whispers-closing-colors">
+
+                            <i style="background:#48787d"></i>
+                            <i style="background:#293b61"></i>
+                            <i style="background:#62466f"></i>
+                            <i style="background:#a49bbd"></i>
+                            <i style="background:#ad6860"></i>
+
+                        </div>
+
+                    </div>
+
+                    <a href="work.html" class="case-back">
+                        ← Back to selected work
+                    </a>
+
+                </section>
+
+            </article>
+
+        </div>
+
+    </main>
+
+    <div data-site-footer></div>
+
+    <script src="assets/js/site.js"></script>
+    <script src="assets/js/case-study.js"></script>
+
+
+    <!-- INTERACTIVE DEMO SWITCHER -->
+
+    <script>
+
+        (() => {
+
+            const experiences = {
+
+                archive: {
+
+                    number: "EXPERIENCE 01 / DISCOVER",
+
+                    title: "Whispers Archive",
+
+                    headline:
+                        "Some thoughts are too quiet to say out loud.",
+
+                    description:
+                        "Visitors can discover personal confessions and contribute a whisper of their own, transforming an individual thought into part of a larger collection.",
+
+                    steps: [
+                        "Reveal a whisper.",
+                        "Read or listen to the confession.",
+                        "Contribute a thought of your own."
+                    ],
+
+                    url:
+                        "assets/demos/whispers/archive/index.html"
+
+                },
+
+                soundtrack: {
+
+                    number: "EXPERIENCE 02 / ASSOCIATE",
+
+                    title: "Soundtrack to My Secret",
+
+                    headline:
+                        "Every secret has a feeling. Every feeling has a sound.",
+
+                    description:
+                        "A musical interpretation of emotional expression, connecting personal thoughts with songs and creating another way to engage with difficult feelings.",
+
+                    steps: [
+                        "Enter a fictional or personal thought.",
+                        "Submit your secret.",
+                        "Discover its musical association."
+                    ],
+
+                    url:
+                        "assets/demos/whispers/soundtrack/index.html"
+
+                },
+
+                air: {
+
+                    number: "EXPERIENCE 03 / RELEASE",
+
+                    title: "Air It Out",
+
+                    headline:
+                        "A small act of letting go.",
+
+                    description:
+                        "Visitors can write down a worry and watch their words transform into a floating visual element, creating a temporary space for reflection and symbolic release.",
+
+                    steps: [
+                        "Write down a worry.",
+                        "Submit your thought.",
+                        "Watch it float away."
+                    ],
+
+                    url:
+                        "assets/demos/whispers/air-it-out/index.html"
+
+                }
+
+            };
+
+            const tabs = document.querySelectorAll(".whispers-tab");
+
+            const frame = document.getElementById(
+                "whispers-demo-frame"
+            );
+
+            let currentExperience = "archive";
+
+            function selectExperience(key) {
+
+                const experience = experiences[key];
+
+                if (!experience) return;
+
+                currentExperience = key;
+
+                tabs.forEach(tab => {
+
+                    const active =
+                        tab.dataset.experience === key;
+
+                    tab.classList.toggle("active", active);
+
+                    tab.setAttribute(
+                        "aria-pressed",
+                        String(active)
+                    );
+
+                });
+
+                document.getElementById(
+                    "experience-number"
+                ).textContent = experience.number;
+
+                document.getElementById(
+                    "experience-title"
+                ).textContent = experience.title;
+
+                document.getElementById(
+                    "experience-headline"
+                ).textContent = experience.headline;
+
+                document.getElementById(
+                    "experience-description"
+                ).textContent = experience.description;
+
+                const steps = document.getElementById(
+                    "experience-steps"
+                );
+
+                steps.replaceChildren();
+
+                experience.steps.forEach(step => {
+
+                    const li = document.createElement("li");
+
+                    li.textContent = step;
+
+                    steps.appendChild(li);
+
+                });
+
+                document.getElementById(
+                    "experience-link"
+                ).href = experience.url;
+
+                frame.title =
+                    experience.title + " interactive prototype";
+
+                frame.src = experience.url;
+
+            }
+
+            tabs.forEach(tab => {
+
+                tab.addEventListener("click", () => {
+
+                    selectExperience(
+                        tab.dataset.experience
+                    );
+
+                });
+
+            });
+
+            document.getElementById(
+                "whispers-reset"
+            ).addEventListener("click", () => {
+
+                frame.src = experiences[currentExperience].url;
+
+            });
+
+        })();
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,1549 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+
+/* ========================================
+   CROCS — PROJECT VARIABLES
+   ======================================== */
+
+.crocs-page {
+    --croc-green: #88c600;
+    --croc-forest: #21472c;
+    --croc-lime: #d1ebaa;
+    --croc-cream: #fffdf5;
+    --croc-ink: #202020;
+    --croc-line: #dce3d6;
+}
+
+.crocs-page .case-sidebar a.active {
+    color: var(--croc-forest);
+}
+
+.crocs-page .case-sidebar a.active::before {
+    background: var(--croc-green);
+}
+
+.crocs-page .case-hero img {
+    border-radius: 8px;
+}
+
+.crocs-page .case-media img {
+    border-radius: 6px;
+}
+
+.crocs-page .case-section {
+    margin-bottom: 100px;
+}
+
+
+/* ========================================
+   DESIGN QUESTION
+   ======================================== */
+
+.crocs-question {
+    background: var(--croc-lime);
+    padding: clamp(24px, 5vw, 60px);
+    border-radius: 6px;
+    margin: 36px 0;
+}
+
+.crocs-question > span {
+    font-family: "Intel One Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    color: var(--croc-forest);
+}
+
+.crocs-question h3 {
+    font-size: clamp(26px, 4vw, 48px);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.045em;
+    color: var(--croc-forest);
+    margin: 24px 0 0;
+}
+
+
+/* ========================================
+   SHARED GRID
+   ======================================== */
+
+.crocs-two-col {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 32px 0;
+}
+
+.crocs-insight {
+    padding: 24px;
+    border: 1px solid var(--case-line);
+    border-radius: 6px;
+}
+
+.crocs-insight > span {
+    font-family: "Intel One Mono", monospace;
+    font-size: 10px;
+    color: #777770;
+}
+
+.crocs-insight h3 {
+    font-size: 23px;
+    margin: 20px 0 12px;
+}
+
+.crocs-insight p {
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* ========================================
+   BRAND STRATEGY
+   ======================================== */
+
+.crocs-strategy-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1px;
+    background: var(--croc-line);
+    border: 1px solid var(--croc-line);
+    border-radius: 6px;
+    overflow: hidden;
+    margin: 32px 0;
+}
+
+.crocs-strategy-grid > div {
+    padding: 28px;
+    background: #f3f5ed;
+}
+
+.crocs-strategy-grid span {
+    font-family: "Intel One Mono", monospace;
+    font-size: 10px;
+    color: #71806b;
+}
+
+.crocs-strategy-grid h3 {
+    font-size: 23px;
+    color: var(--croc-forest);
+    margin: 24px 0 12px;
+}
+
+.crocs-strategy-grid p {
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* ========================================
+   BRAND MANIFESTO
+   ======================================== */
+
+.crocs-manifesto {
+    background: var(--croc-forest);
+    color: var(--croc-lime);
+    padding: clamp(28px, 5vw, 60px);
+    border-radius: 6px;
+    margin: 36px 0;
+    overflow: hidden;
+}
+
+.crocs-manifesto > span {
+    font-family: "Intel One Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+}
+
+.crocs-manifesto h3 {
+    font-family: "Archivo Black", Arial, sans-serif;
+    font-size: clamp(32px, 5vw, 70px);
+    line-height: 1.04;
+    letter-spacing: -0.06em;
+    color: var(--croc-lime);
+    margin: 50px 0;
+}
+
+.crocs-manifesto img {
+    width: 130px;
+    max-width: 35%;
+}
+
+
+/* ========================================
+   DIGITAL MIND MAP
+   ======================================== */
+
+.crocs-mindmap {
+    --map-bg: #f4f6ef;
+
+    background: var(--map-bg);
+    border: 1px solid var(--croc-line);
+    border-radius: 6px;
+    padding: clamp(16px, 3vw, 32px);
+    margin: 32px 0 !important;
+    overflow: hidden;
+}
+
+.crocs-map-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--croc-line);
+
+    font-family: "Intel One Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.05em;
+    color: #71806b;
+}
+
+.crocs-mindmap svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 24px auto;
+}
+
+.map-connections {
+    fill: none;
+    stroke: #a8b5a1;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+}
+
+.crocs-mindmap svg text {
+    font-family: Inter, sans-serif;
+    text-anchor: middle;
+    dominant-baseline: middle;
+}
+
+.map-keywords text {
+    font-size: 17px;
+    fill: #52604e;
+    paint-order: stroke;
+    stroke: var(--map-bg);
+    stroke-width: 16px;
+    stroke-linejoin: round;
+}
+
+.map-category rect {
+    fill: #d6e8ce;
+    stroke: #b5c9ad;
+    stroke-width: 1;
+}
+
+.map-category text {
+    fill: var(--croc-forest);
+    font-size: 19px;
+    font-weight: 500;
+}
+
+.map-center ellipse {
+    fill: #b5e66b;
+}
+
+.map-center text {
+    fill: var(--croc-forest);
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+}
+
+.crocs-mindmap figcaption {
+    border-top: 1px solid var(--croc-line);
+    padding-top: 16px;
+    color: #71806b;
+}
+
+
+/* ========================================
+   PRODUCT FEATURES
+   ======================================== */
+
+.crocs-feature {
+    background: #fff;
+    border: 1px solid var(--case-line);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.crocs-feature img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    padding: 16px;
+}
+
+.crocs-feature figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px;
+    margin: 0;
+    border-top: 1px solid var(--case-line);
+}
+
+.crocs-feature figcaption strong {
+    font-family: Inter, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #202020;
+}
+
+
+/* ========================================
+   LOGO PRESENTATION
+   ======================================== */
+
+.crocs-logo-showcase {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+
+    min-height: 350px;
+    padding: 28px;
+    background: var(--croc-cream);
+    border: 1px solid var(--croc-line);
+    border-radius: 6px;
+    margin: 32px 0;
+}
+
+.crocs-logo-showcase img {
+    width: 72%;
+    max-width: 620px;
+    max-height: 260px;
+    object-fit: contain;
+}
+
+.crocs-logo-showcase span {
+    font-family: "Intel One Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.07em;
+    color: var(--croc-forest);
+}
+
+
+/* ========================================
+   INTERACTIVE COLOR PALETTE
+   ======================================== */
+
+.crocs-palette {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    border: 1px solid var(--croc-line);
+    border-radius: 6px;
+    overflow: hidden;
+    margin: 24px 0 12px;
+}
+
+.crocs-swatch {
+    appearance: none;
+    border: 0;
+    border-radius: 0;
+    background: var(--swatch);
+    color: var(--ink);
+    min-height: 180px;
+    padding: 16px 12px;
+    cursor: pointer;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    gap: 8px;
+
+    text-align: left;
+    transition: filter 180ms ease;
+}
+
+.crocs-swatch:hover {
+    filter: brightness(0.94);
+}
+
+.crocs-swatch:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -5px;
+}
+
+.crocs-swatch span {
+    font-family: "Intel One Mono", monospace;
+    font-size: 10px;
+}
+
+.crocs-swatch .swatch-name {
+    font-family: Inter, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.crocs-page .crocs-small-note {
+    font-family: "Intel One Mono", monospace;
+    font-size: 10px;
+    color: #777770;
+}
+
+
+/* ========================================
+   TYPOGRAPHY SPECIMENS
+   ======================================== */
+
+.crocs-type-system {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 24px 0 40px;
+}
+
+.crocs-type-display,
+.crocs-type-body {
+    min-width: 0;
+    padding: clamp(20px, 3vw, 32px);
+    border-radius: 6px;
+}
+
+.crocs-type-display {
+    background: var(--croc-forest);
+    color: var(--croc-lime);
+}
+
+.crocs-type-body {
+    background: var(--croc-lime);
+    color: var(--croc-forest);
+}
+
+.crocs-type-system > div > span {
+    font-family: "Intel One Mono", monospace;
+    font-size: 10px;
+}
+
+.crocs-type-display h4 {
+    font-family: "Archivo Black", Arial, sans-serif;
+    font-size: clamp(25px, 3.4vw, 46px);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -0.055em;
+    margin: 40px 0;
+}
+
+.crocs-type-body h4 {
+    font-family: Inter, sans-serif;
+    font-size: clamp(22px, 2.5vw, 34px);
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+    font-weight: 500;
+    margin: 40px 0 20px;
+}
+
+.crocs-type-body p {
+    color: var(--croc-forest);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.crocs-alphabet {
+    font-size: 13px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+    opacity: 0.85;
+}
+
+.crocs-type-display .crocs-alphabet {
+    font-family: "Archivo Black", Arial, sans-serif;
+    letter-spacing: 0.08em;
+}
+
+
+/* ========================================
+   MODULAR GRAPHIC PATTERNS
+   ======================================== */
+
+.crocs-pattern-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 28px 0;
+}
+
+.crocs-pattern {
+    aspect-ratio: 1 / 1;
+    position: relative;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.crocs-pattern span {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+
+    background: var(--croc-cream);
+    color: var(--croc-forest);
+    padding: 7px 9px;
+    border-radius: 3px;
+
+    font-family: "Intel One Mono", monospace;
+    font-size: 9px;
+}
+
+.pattern-one {
+    background-color: var(--croc-lime);
+    background-image: radial-gradient(
+        circle,
+        var(--croc-forest) 26%,
+        transparent 28%
+    );
+    background-size: 40px 40px;
+}
+
+.pattern-two {
+    background-color: var(--croc-forest);
+    background-image: radial-gradient(
+        circle,
+        var(--croc-lime) 30%,
+        transparent 31%
+    );
+    background-size: 105px 105px;
+}
+
+.pattern-three {
+    background-color: var(--croc-green);
+    background-image: radial-gradient(
+        circle,
+        var(--croc-forest) 37%,
+        transparent 38%
+    );
+    background-size: 210px 210px;
+    background-position: -50px -80px;
+}
+
+
+/* ========================================
+   CAMPAIGN COLLECTIONS
+   ======================================== */
+
+.crocs-campaign {
+    margin: 40px 0 56px;
+}
+
+.crocs-campaign-heading {
+    padding: clamp(24px, 4vw, 40px);
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.crocs-campaign-heading > span {
+    font-family: "Intel One Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+}
+
+.crocs-campaign-heading h3 {
+    font-family: "Archivo Black", Arial, sans-serif;
+    font-size: clamp(32px, 5vw, 60px);
+    font-weight: 400;
+    letter-spacing: -0.055em;
+    line-height: 1.1;
+    margin: 20px 0 12px;
+    color: inherit;
+}
+
+.crocs-campaign-heading p {
+    color: inherit;
+    font-size: 14px;
+    margin: 0;
+}
+
+.crocs-campaign-heading.summer {
+    background: #f5c2ce;
+    color: #94335a;
+}
+
+.crocs-campaign-heading.mad {
+    background: #68217d;
+    color: #f8d6f8;
+}
+
+.crocs-campaign-heading.clouds {
+    background: #c2dff2;
+    color: #245b8e;
+}
+
+.crocs-campaign-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    align-items: start;
+}
+
+.crocs-campaign-pair img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: contain;
+    background: #fff;
+    border: 1px solid var(--case-line);
+    border-radius: 6px;
+}
+
+.crocs-campaign-pair figcaption {
+    padding: 0 2px;
+}
+
+
+/* ========================================
+   APPLICATIONS
+   ======================================== */
+
+.crocs-billboard {
+    margin: 28px 0 40px !important;
+}
+
+.crocs-billboard img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* ========================================
+   CLOSING
+   ======================================== */
+
+.crocs-closing {
+    background: var(--croc-lime);
+    min-height: 300px;
+    border-radius: 6px;
+    padding: 50px 30px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 36px;
+
+    margin: 40px 0;
+}
+
+.crocs-closing img {
+    width: 65%;
+    max-width: 450px;
+}
+
+.crocs-closing span {
+    font-family: "Intel One Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    color: var(--croc-forest);
+    text-align: center;
+}
+
+.crocs-page .crocs-disclaimer {
+    font-size: 12px;
+    color: #888880;
+    margin-bottom: 40px;
+}
+
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+
+@media (max-width: 900px) {
+
+    .crocs-swatch {
+        min-height: 140px;
+        padding: 12px 8px;
+    }
+
+    .crocs-swatch .swatch-name {
+        font-size: 11px;
+    }
+
+    .crocs-swatch span {
+        font-size: 9px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .crocs-page .case-section {
+        margin-bottom: 64px;
+    }
+
+    .crocs-two-col,
+    .crocs-strategy-grid,
+    .crocs-type-system {
+        grid-template-columns: 1fr;
+    }
+
+    .crocs-palette {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .crocs-swatch:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .crocs-swatch {
+        min-height: 120px;
+        padding: 16px;
+    }
+
+    .crocs-pattern-grid {
+        gap: 6px;
+    }
+
+    .crocs-pattern span {
+        font-size: 7px;
+        bottom: 6px;
+        left: 6px;
+        padding: 5px;
+    }
+
+    .crocs-mindmap {
+        padding: 12px;
+    }
+
+    .crocs-map-heading {
+        font-size: 8px;
+    }
+
+    .map-keywords text {
+        font-size: 20px;
+    }
+
+    .crocs-logo-showcase {
+        min-height: 240px;
+        gap: 30px;
+    }
+
+    .crocs-campaign-pair {
+        gap: 8px;
+    }
+
+    .crocs-closing {
+        min-height: 220px;
+    }
+
+}
+
+/* ========================================
+   REFINED PROCESS IMAGE SIZING
+   ======================================== */
+
+.crocs-page .case-media:has(img[src*="logo-iterations"]) {
+    max-width: 720px;
+    margin: 28px auto !important;
+}
+
+.crocs-page .case-media:has(img[src*="final-logo-construction"]) {
+    max-width: 580px;
+    margin: 28px auto !important;
+}
+
+.crocs-page .case-media:has(img[src*="logo-variation"]) {
+    max-width: 560px;
+    margin: 28px auto !important;
+}
+
+/* Remove unnecessary image framing */
+
+.crocs-page img[src*="logo-iterations"],
+.crocs-page img[src*="final-logo-construction"],
+.crocs-page img[src*="logo-variation"] {
+    width: 100%;
+    height: auto;
+    border: none;
+    border-radius: 0;
+    object-fit: contain;
+}
+
+/* More compact primary logo presentation */
+
+.crocs-page .crocs-logo-showcase {
+    min-height: 260px;
+    padding: 24px;
+    gap: 28px;
+}
+
+.crocs-page .crocs-logo-showcase img {
+    width: 55%;
+    max-width: 400px;
+    max-height: 180px;
+}
+
+/* Compact captions */
+
+.crocs-page .case-media:has(img[src*="logo"]) figcaption {
+    text-align: center;
+    max-width: 560px;
+    margin: 12px auto 0;
+}
+
+/* Compact process image frames */
+
+.crocs-page .case-content .crocs-process-frame,
+.crocs-page .case-content .crocs-construction-frame,
+.crocs-page .case-content .crocs-variation-frame {
+    width: 65% !important;
+    max-width: 540px !important;
+    min-width: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    margin: 28px auto 40px !important;
+    background: transparent !important;
+    border: none !important;
+    aspect-ratio: auto !important;
+}
+
+.crocs-page .case-content .crocs-construction-frame {
+    max-width: 460px !important;
+}
+
+.crocs-page .case-content .crocs-variation-frame {
+    max-width: 420px !important;
+}
+
+.crocs-page .case-content .crocs-process-frame img,
+.crocs-page .case-content .crocs-construction-frame img,
+.crocs-page .case-content .crocs-variation-frame img {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: 480px !important;
+    padding: 0 !important;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
+    border: none !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+}
+
+.crocs-page .case-content figure figcaption {
+    margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+    .crocs-page .case-content .crocs-process-frame,
+    .crocs-page .case-content .crocs-construction-frame,
+    .crocs-page .case-content .crocs-variation-frame {
+        width: 100% !important;
+    }
+}
+
+/* ========================================
+   ORGANIC BRAND CONSTELLATION
+   ======================================== */
+
+.crocs-organic-map {
+    --map-bg: #f1f3eb;
+    background: var(--map-bg);
+    border: 1px solid #dce3d6;
+    border-radius: 6px;
+    padding: 24px;
+    margin: 32px 0 !important;
+}
+
+.crocs-organic-map svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 24px 0;
+    overflow: visible;
+}
+
+.organic-branch {
+    fill: none;
+    stroke: #8fa783;
+    stroke-width: 1.8;
+}
+
+.organic-twig {
+    fill: none;
+    stroke: #b5c2ab;
+    stroke-width: 1.1;
+}
+
+.organic-crosslinks {
+    fill: none;
+    stroke: #a3b39a;
+    stroke-width: 1;
+    stroke-dasharray: 5 7;
+    opacity: 0.6;
+}
+
+.organic-node {
+    fill: #d1e3bc;
+    stroke: none;
+    transition: fill 200ms ease;
+}
+
+.organic-node:hover {
+    fill: #b5d88f;
+}
+
+.organic-center {
+    fill: #21472c;
+}
+
+.organic-dot {
+    fill: #88c600;
+}
+
+.crocs-organic-map svg .organic-label {
+    font-family: Inter, sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    fill: #21472c;
+    text-anchor: middle;
+    dominant-baseline: middle;
+    pointer-events: none;
+}
+
+.crocs-organic-map svg .organic-leaf {
+    font-family: Inter, sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    fill: #52604e;
+    text-anchor: middle;
+
+    paint-order: stroke;
+    stroke: var(--map-bg);
+    stroke-width: 8px;
+    stroke-linejoin: round;
+}
+
+.organic-logo {
+    pointer-events: none;
+}
+
+.crocs-organic-map figcaption {
+    border-top: 1px solid #dce3d6;
+    padding-top: 16px;
+}
+
+@media (max-width: 650px) {
+    .crocs-organic-map {
+        padding: 12px;
+    }
+
+    .crocs-organic-map svg {
+        min-width: 680px;
+    }
+
+    .crocs-map-scroll {
+        overflow-x: auto;
+    }
+}
+
+/* ========================================
+   CROCS / EXPLORATORY GRAPHICS
+   ======================================== */
+
+.crocs-page .crocs-brainstorm,
+.crocs-page .crocs-word-collage {
+    --graphic-paper: #f7f6f2;
+    --graphic-forest: #21472c;
+    --graphic-green: #88c600;
+
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 48px 0 56px !important;
+    padding: 0 !important;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: hidden;
+}
+
+
+/* Shared figure headings */
+
+.crocs-graphic-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+
+    padding: 0 0 14px;
+    border-bottom: 1px solid #dcdcd5;
+
+    font-family: "Intel One Mono", monospace;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: .06em;
+    color: #777770;
+}
+
+.crocs-graphic-scroll {
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: thin;
+}
+
+.crocs-brainstorm svg,
+.crocs-word-collage svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 28px auto;
+    overflow: visible;
+}
+
+.crocs-brainstorm figcaption,
+.crocs-word-collage figcaption {
+    max-width: 650px;
+    margin: 12px 0 0 !important;
+    padding-top: 14px;
+    border-top: 1px solid #dcdcd5;
+
+    font-family: "Intel One Mono", monospace;
+    font-size: 11px;
+    line-height: 1.7;
+    color: #777770;
+}
+
+
+/* ========================================
+   A / ORGANIC BRAINSTORMING MAP
+   ======================================== */
+
+.brainstorm-main-lines {
+    fill: none;
+    stroke: #75816e;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+}
+
+.brainstorm-sub-lines {
+    fill: none;
+    stroke: #a4aa9c;
+    stroke-width: 1.1;
+    stroke-linecap: round;
+}
+
+.brainstorm-cross-lines {
+    fill: none;
+    stroke: #a4aa9c;
+    stroke-width: 1;
+    stroke-dasharray: 4 6;
+    opacity: .6;
+}
+
+.brainstorm-category {
+    font-family: "Instrument Serif", Georgia, serif;
+    font-size: 34px;
+    font-weight: 400;
+    font-style: italic;
+
+    fill: #21472c;
+    text-anchor: middle;
+    dominant-baseline: middle;
+
+    paint-order: stroke;
+    stroke: #f7f6f2;
+    stroke-width: 13px;
+    stroke-linejoin: round;
+}
+
+.brainstorm-keyword {
+    font-family: Inter, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+
+    fill: #62645d;
+    text-anchor: middle;
+    dominant-baseline: middle;
+
+    paint-order: stroke;
+    stroke: #f7f6f2;
+    stroke-width: 9px;
+    stroke-linejoin: round;
+}
+
+.brainstorm-highlight {
+    fill: none;
+    stroke: #88c600;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* ========================================
+   B / TYPOGRAPHIC ASSOCIATION COLLAGE
+   ======================================== */
+
+.collage-heavy {
+    font-family: "Archivo Black", Inter, sans-serif;
+    font-weight: 900;
+    fill: #21472c;
+}
+
+.collage-serif {
+    font-family: "Instrument Serif", Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    fill: #21472c;
+}
+
+.collage-small {
+    font-family: Inter, sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    fill: #52604e;
+}
+
+.collage-connections {
+    fill: none;
+    stroke: #8b9c80;
+    stroke-width: 1.4;
+    stroke-dasharray: 4 6;
+    stroke-linecap: round;
+}
+
+.collage-highlight {
+    fill: none;
+    stroke: #88c600;
+    stroke-width: 2;
+    stroke-linecap: round;
+}
+
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+
+@media (max-width: 700px) {
+
+    .crocs-brainstorm svg,
+    .crocs-word-collage svg {
+        min-width: 650px;
+        margin: 20px 0;
+    }
+
+    .crocs-page .crocs-brainstorm,
+    .crocs-page .crocs-word-collage {
+        margin: 32px 0 40px !important;
+    }
+
+    .crocs-graphic-label {
+        font-size: 9px;
+    }
+
+}
+/* ========================================
+   CROCS / WORDMARK VARIATIONS
+   ======================================== */
+
+.crocs-page .crocs-variation-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: clamp(32px, 5vw, 72px);
+    margin: 48px 0 64px;
+}
+
+.crocs-page .crocs-variation-figure {
+    width: 100%;
+    min-width: 0;
+    margin: 0 !important;
+    padding: 0;
+    background: transparent;
+    border: none;
+}
+
+.crocs-page .crocs-variation-crop {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    background: transparent;
+}
+
+.crocs-page .crocs-variation-crop img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    width: 225% !important;
+    max-width: none !important;
+    height: auto !important;
+    max-height: none !important;
+
+    transform: translate(-50%, -50%);
+    object-fit: contain;
+
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+
+    mix-blend-mode: multiply;
+}
+
+.crocs-page .crocs-variation-figure figcaption {
+    text-align: center;
+    margin-top: 16px;
+}
+
+.crocs-page .crocs-variation-copy {
+    min-width: 0;
+}
+
+.crocs-page .crocs-variation-copy h3 {
+    font-size: clamp(28px, 3vw, 42px);
+    font-weight: 400;
+    letter-spacing: -.045em;
+    line-height: 1.15;
+    margin: 16px 0 24px;
+}
+
+.crocs-page .crocs-variation-copy p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.crocs-page .crocs-variation-note {
+    border-top: 1px solid #dcdcd5;
+    padding-top: 24px;
+    margin-top: 28px;
+}
+
+.crocs-page .crocs-variation-note h4 {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0 0 12px;
+}
+
+@media (max-width: 700px) {
+
+    .crocs-page .crocs-variation-layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .crocs-page .crocs-variation-figure {
+        max-width: 320px;
+        margin: 0 auto !important;
+    }
+
+}
+/* ========================================
+   CROCS / MINIMAL MIND MAP
+   ======================================== */
+
+/* Remove decorative circles and underlines */
+
+.crocs-page .brainstorm-highlight {
+    display: none !important;
+}
+
+/* Remove unnecessary cross connections */
+
+.crocs-page .brainstorm-cross-lines {
+    display: none !important;
+}
+
+/* Remove the green blob behind the logo */
+
+.crocs-brainstorm svg > path[fill="#d1ebaa"] {
+    fill: transparent !important;
+}
+
+/* Consistent typography */
+
+.crocs-page .brainstorm-category {
+    font-family: Inter, sans-serif !important;
+    font-size: 27px !important;
+    font-style: normal !important;
+    font-weight: 600 !important;
+    letter-spacing: -1px;
+    fill: #21472c;
+    stroke-width: 14px;
+}
+
+.crocs-page .brainstorm-keyword {
+    font-family: Inter, sans-serif !important;
+    font-size: 15px !important;
+    font-style: normal !important;
+    font-weight: 400 !important;
+    fill: #666960;
+}
+
+/* Refined connections */
+
+.crocs-page .brainstorm-main-lines {
+    stroke: #82947b;
+    stroke-width: 1.4;
+}
+
+.crocs-page .brainstorm-sub-lines {
+    stroke: #b4b9af;
+    stroke-width: 1;
+}
+
+/* More compact overall composition */
+
+.crocs-page .crocs-brainstorm svg {
+    width: 100%;
+    max-width: 850px;
+    margin: 32px auto;
+}
+/* ========================================
+   CROCS / REFINED TYPOGRAPHIC COLLAGE
+   ======================================== */
+
+/* Remove circles and underlines */
+
+.crocs-page .collage-highlight {
+    display: none !important;
+}
+
+.crocs-page .crocs-word-collage svg > g[fill="#88c600"] {
+    display: none !important;
+}
+
+/* Remove decorative dashed connections */
+
+.crocs-page .collage-connections {
+    display: none !important;
+}
+
+/* Use a single font family */
+
+.crocs-page .collage-heavy {
+    font-family: Inter, sans-serif !important;
+    font-weight: 900 !important;
+    font-style: normal !important;
+    fill: #21472c;
+}
+
+.crocs-page .collage-serif {
+    font-family: Inter, sans-serif !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    letter-spacing: -1.5px;
+    fill: #21472c;
+}
+
+.crocs-page .collage-small {
+    font-family: Inter, sans-serif !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    fill: #62645d;
+}
+
+/* Remove random text rotations */
+
+.crocs-page .crocs-word-collage text {
+    transform: none !important;
+}
+
+/* Keep the central wordmark horizontal */
+
+.crocs-page .crocs-word-collage svg > g[transform] {
+    transform: none !important;
+}
+
+/* Remove the dark rectangle behind the logo */
+
+.crocs-page .crocs-word-collage svg > g > rect {
+    fill: transparent !important;
+}
+
+/* Overall sizing */
+
+.crocs-page .crocs-word-collage svg {
+    width: 100%;
+    max-width: 850px;
+    margin: 32px auto;
+}
+
+/* ========================================
+   CROCS / TYPOGRAPHIC EXPLORATION BOARD
+   ======================================== */
+
+.crocs-page .crocs-type-board {
+    width: 100%;
+    max-width: 100%;
+    margin: 36px 0 48px !important;
+    padding: 0;
+    border: none;
+    background: transparent;
+}
+
+.crocs-type-board .type-board-grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 20px;
+    container-type: inline-size;
+}
+
+
+/* Shared panel styling */
+
+.crocs-type-board .type-board-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    min-width: 0;
+    min-height: 210px;
+
+    padding: clamp(18px, 3vw, 32px);
+
+    font-family: Inter, sans-serif;
+    box-sizing: border-box;
+}
+
+.crocs-type-board .board-label {
+    display: block;
+
+    font-family: Inter, sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: .09em;
+    line-height: 1.5;
+}
+
+.crocs-type-board .board-content {
+    margin-top: 28px;
+}
+
+.crocs-type-board .board-display {
+    font-family: Inter, sans-serif;
+    font-style: normal;
+    line-height: 1.05;
+    letter-spacing: -.045em;
+}
+
+.crocs-type-board .board-content p {
+    font-family: Inter, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: inherit;
+    margin: 16px 0 0;
+}
+
+
+/* 01 / Comfort */
+
+.crocs-type-board .board-comfort {
+    grid-column: span 7;
+    background: #21472c;
+    color: #d1ebaa;
+}
+
+.board-comfort .board-display {
+    font-size: clamp(30px, 8cqw, 90px);
+    font-weight: 900;
+}
+
+
+/* 02 / Organic form */
+
+.crocs-type-board .board-form {
+    grid-column: span 5;
+    background: #e5edda;
+    color: #21472c;
+}
+
+.board-form .board-display {
+    font-size: clamp(30px, 5.5cqw, 62px);
+    font-weight: 600;
+}
+
+
+/* 03 / Play */
+
+.crocs-type-board .board-play {
+    grid-column: span 4;
+    background: #b5e66b;
+    color: #21472c;
+}
+
+.board-play .board-display {
+    font-size: clamp(42px, 9cqw, 100px);
+    font-weight: 900;
+}
+
+
+/* 04 / Individuality */
+
+.crocs-type-board .board-expression {
+    grid-column: span 8;
+    background: #eeede8;
+    color: #21472c;
+}
+
+.board-expression .board-display {
+    font-size: clamp(24px, 4.5cqw, 52px);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.board-expression .board-display strong {
+    font-weight: 700;
+}
+
+
+/* Color strip */
+
+.crocs-type-board .board-color-strip {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    height: 32px;
+    margin-top: 8px;
+}
+
+.crocs-type-board figcaption {
+    margin-top: 18px !important;
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    .crocs-type-board .type-board-grid {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    .crocs-type-board .type-board-panel {
+        grid-column: 1 / -1;
+        min-height: 180px;
+        padding: 24px;
+    }
+
+    .crocs-type-board .board-comfort .board-display {
+        font-size: 12cqw;
+    }
+
+    .crocs-type-board .board-form .board-display {
+        font-size: 10cqw;
+    }
+
+    .crocs-type-board .board-play .board-display {
+        font-size: 16cqw;
+    }
+
+    .crocs-type-board .board-expression .board-display {
+        font-size: 8cqw;
+    }
+
+    .crocs-type-board .board-color-strip {
+        height: 24px;
+    }
+
+}

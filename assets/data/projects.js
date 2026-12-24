@@ -42,4 +42,30 @@ window.WORK_PROJECTS = [
         image: "assets/images/work/cctv/hero.webp",
         href: "cctv.html"
     },
+    {
+    id: "crocs",
+    title: "Reimagining Crocs",
+    year: "2025",
+    description: "Reinterpreting an iconic footwear brand through individuality, play, and self-expression.",
+    tags: [
+        "Brand Identity",
+        "Graphic Design",
+        "Art Direction"
+    ],
+    image: "assets/images/work/crocs/hero.webp",
+    href: "crocs.html"
+    },
+    {
+    id: "whispers",
+    title: "Whispers Archive",
+    year: "2025",
+    description: "Exploring vulnerability and emotional expression through interactive ceramics and digital experiences.",
+    tags: [
+        "Interaction Design",
+        "Creative Coding",
+        "Physical Computing"
+    ],
+    video: "assets/images/work/whispers/thumbnail.mp4",
+    href: "whispers.html"
+    },
 ];

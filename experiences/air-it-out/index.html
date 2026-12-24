@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Air It Out</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Crimson+Pro:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="background-glow"></div>
+
+  <main class="container">
+
+    <header>
+      <p class="eyebrow">A SMALL ACT OF LETTING GO</p>
+
+      <h1>Air It Out</h1>
+
+      <p class="intro">
+        You don't have to carry everything.
+        Put it into words, and let it go.
+      </p>
+    </header>
+
+    <section class="release-section">
+
+      <p class="section-label">WHAT'S ON YOUR MIND?</p>
+
+      <textarea
+        id="worry-input"
+        placeholder="A worry, a thought, something you need to release..."
+        maxlength="180"
+      ></textarea>
+
+      <button id="release-button">
+        Let it go ✧
+      </button>
+
+      <p class="small-note">
+        Whatever it is, you can leave it here.
+      </p>
+
+    </section>
+
+    <section class="sky" id="sky">
+      <div class="sky-message" id="sky-message">
+        Your worries are allowed to leave.
+      </div>
+    </section>
+
+    <footer>
+      <p>Take a breath. You can begin again.</p>
+      <span>✧</span>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,353 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  color: #eee6f5;
+  font-family: 'Crimson Pro', serif;
+  overflow-x: hidden;
+
+  background:
+    radial-gradient(circle at 18% 25%, rgba(54, 30, 105, 0.65), transparent 45%),
+    radial-gradient(circle at 85% 70%, rgba(17, 62, 112, 0.55), transparent 48%),
+    radial-gradient(circle at 50% 100%, rgba(73, 30, 86, 0.35), transparent 55%),
+    #070610;
+}
+
+/* Background sparkles */
+
+.sparkles {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+
+  background-image:
+    radial-gradient(circle, rgba(220, 210, 255, 0.35) 1.5px, transparent 2px),
+    radial-gradient(circle, rgba(195, 177, 225, 0.25) 2px, transparent 3px),
+    radial-gradient(circle, rgba(255, 182, 193, 0.25) 1.5px, transparent 2px);
+
+  background-size: 230px 230px, 290px 290px, 190px 190px;
+  background-position: 15% 25%, 60% 55%, 80% 30%;
+  animation: sparkle-move 70s linear infinite;
+}
+
+@keyframes sparkle-move {
+  from {
+    background-position: 15% 25%, 60% 55%, 80% 30%;
+  }
+
+  to {
+    background-position: 115% 125%, 160% 155%, 180% 130%;
+  }
+}
+
+/* Main layout */
+
+.container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 680px;
+  margin: auto;
+  padding: 75px 25px 35px;
+  text-align: center;
+}
+
+/* Header */
+
+.eyebrow {
+  font-family: 'Crimson Pro', serif;
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #b7a3d2;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(48px, 10vw, 76px);
+  font-weight: 300;
+  letter-spacing: 1px;
+  color: #f1e7ff;
+  text-shadow: 0 0 25px rgba(186, 151, 255, 0.25);
+}
+
+.intro {
+  max-width: 390px;
+  margin: 18px auto 0;
+  font-size: 19px;
+  line-height: 1.6;
+  color: #c4b9d0;
+}
+
+/* Archive section */
+
+.archive {
+  margin-top: 75px;
+}
+
+.archive-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  color: #b9a3d8;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.archive-heading span {
+  color: #e2c5ef;
+  font-size: 16px;
+}
+
+.paper-container {
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 30px auto;
+  perspective: 1000px;
+}
+
+.paper {
+  width: 100%;
+  max-width: 440px;
+  min-height: 190px;
+  padding: 35px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  background:
+    linear-gradient(145deg, rgba(242, 231, 245, 0.96), rgba(211, 195, 223, 0.96));
+
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 3px;
+  box-shadow:
+    0 15px 50px rgba(0, 0, 0, 0.35),
+    0 0 35px rgba(183, 146, 220, 0.12);
+
+  transform: rotate(-1deg);
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.paper.reveal {
+  animation: revealPaper 0.65s ease;
+}
+
+@keyframes revealPaper {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) rotate(2deg) scale(0.96);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) rotate(-1deg) scale(1);
+  }
+}
+
+.paper-label {
+  color: #8b719f;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.whisper-text {
+  color: #30253a;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(23px, 5vw, 30px);
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+/* Main button */
+
+#whisper-button {
+  padding: 14px 30px;
+  background: rgba(110, 76, 157, 0.35);
+  border: 1px solid rgba(205, 178, 235, 0.5);
+  border-radius: 30px;
+  color: #eee4fa;
+  font-family: 'Crimson Pro', serif;
+  font-size: 17px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#whisper-button:hover {
+  background: rgba(128, 91, 176, 0.55);
+  box-shadow: 0 0 25px rgba(178, 142, 230, 0.2);
+  transform: translateY(-2px);
+}
+
+.button-star {
+  margin-left: 10px;
+  color: #e8c8f2;
+}
+
+.hint {
+  margin-top: 15px;
+  font-size: 15px;
+  color: #9c8eae;
+  font-style: italic;
+}
+
+/* Decorative divider */
+
+.separator {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 75px 0;
+  color: #bda1dc;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+/* Submission section */
+
+.submission {
+  padding: 35px 25px;
+  border: 1px solid rgba(191, 160, 220, 0.18);
+  border-radius: 8px;
+  background: rgba(20, 14, 37, 0.45);
+  box-shadow: 0 0 50px rgba(71, 39, 112, 0.08);
+}
+
+h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  font-size: 43px;
+  color: #eee3fa;
+  margin-bottom: 12px;
+}
+
+.submission-description {
+  color: #b9aec7;
+  font-size: 17px;
+  line-height: 1.6;
+  max-width: 400px;
+  margin: 0 auto 25px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 135px;
+  padding: 18px;
+  resize: vertical;
+  background: rgba(8, 7, 18, 0.65);
+  border: 1px solid rgba(190, 163, 220, 0.25);
+  border-radius: 5px;
+  outline: none;
+
+  color: #f0e7fa;
+  font-family: 'Crimson Pro', serif;
+  font-size: 17px;
+  line-height: 1.5;
+
+  transition: border 0.3s ease;
+}
+
+textarea::placeholder {
+  color: #81758e;
+}
+
+textarea:focus {
+  border-color: rgba(195, 160, 230, 0.75);
+}
+
+.form-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+#character-count {
+  font-size: 13px;
+  color: #988ba7;
+}
+
+.submit-button {
+  padding: 12px 20px;
+  background: rgba(105, 74, 151, 0.5);
+  border: 1px solid rgba(196, 167, 227, 0.4);
+  border-radius: 25px;
+  color: #f0e7fa;
+  font-family: 'Crimson Pro', serif;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-button:hover {
+  background: rgba(137, 94, 183, 0.7);
+}
+
+#submission-message {
+  min-height: 25px;
+  margin-top: 18px;
+  color: #d5b8e8;
+  font-size: 16px;
+  font-style: italic;
+}
+
+/* Footer */
+
+footer {
+  margin-top: 65px;
+  color: #8e819e;
+  font-size: 15px;
+  font-style: italic;
+}
+
+footer span {
+  display: block;
+  margin-top: 12px;
+  color: #c6a6e3;
+}
+
+/* Mobile layout */
+
+@media (max-width: 480px) {
+  .container {
+    padding: 55px 19px 30px;
+  }
+
+  .archive {
+    margin-top: 60px;
+  }
+
+  .paper {
+    min-height: 180px;
+    padding: 28px 20px;
+  }
+
+  .archive-heading {
+    gap: 9px;
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .submission {
+    padding: 30px 18px;
+  }
+
+  .form-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .submit-button {
+    width: 100%;
+  }
+}

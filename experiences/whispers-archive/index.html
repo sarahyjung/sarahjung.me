@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whispers Archive</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;500;600&family=Cormorant+Garamond:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="sparkles"></div>
+
+  <main class="container">
+
+    <header>
+      <p class="eyebrow">AN ARCHIVE OF THE UNHEARD</p>
+      <h1>Whispers Archive</h1>
+      <p class="intro">
+        Some thoughts are too quiet to say out loud.
+        Here, they find a place to exist.
+      </p>
+    </header>
+
+    <section class="archive">
+      <div class="archive-heading">
+        <span>✧</span>
+        <p>A WHISPER FROM THE ARCHIVE</p>
+        <span>✧</span>
+      </div>
+
+      <div class="paper-container">
+        <div class="paper" id="paper">
+          <p class="paper-label">A SECRET WHISPER</p>
+          <p class="whisper-text" id="whisper-text">
+            There are things we carry that no one ever sees.
+          </p>
+        </div>
+      </div>
+
+      <button id="whisper-button">
+        <span>Reveal a whisper</span>
+        <span class="button-star">✧</span>
+      </button>
+
+      <p class="hint">A new voice is waiting to be heard.</p>
+    </section>
+
+    <div class="separator">
+      <span>✧</span>
+      <span>✧</span>
+      <span>✧</span>
+    </div>
+
+    <section class="submission">
+      <p class="eyebrow">LEAVE SOMETHING BEHIND</p>
+      <h2>Add your whisper</h2>
+
+      <p class="submission-description">
+        A thought, a confession, a memory, or something
+        you've never told anyone. It can be anything.
+      </p>
+
+      <form id="whisper-form">
+        <textarea
+          id="whisper-input"
+          placeholder="Write something you've never said out loud..."
+          maxlength="300"
+          required
+        ></textarea>
+
+        <div class="form-bottom">
+          <span id="character-count">0 / 300</span>
+          <button type="submit" class="submit-button">
+            Leave a whisper ✧
+          </button>
+        </div>
+      </form>
+
+      <p id="submission-message"></p>
+    </section>
+
+    <footer>
+      <p>Somewhere between silence and being heard.</p>
+      <span>✧</span>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

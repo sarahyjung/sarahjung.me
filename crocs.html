@@ -1,0 +1,1725 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reimagining Crocs — Sarah Jung</title>
+
+    <meta name="description"
+          content="A conceptual Crocs rebrand exploring individuality, comfort, and self-expression through visual identity, packaging, and campaign design.">
+
+    <link rel="stylesheet" href="assets/css/style.css?v=20261222">
+    <link rel="stylesheet" href="assets/css/case-study.css">
+    <link rel="stylesheet" href="assets/css/crocs.css?v=7">
+
+    <style>
+
+        /* ========================================
+           COMPACT IMAGE FRAMES
+           ======================================== */
+
+        body.crocs-page .case-content figure.compact-figure {
+            display: block !important;
+            width: 100% !important;
+            max-width: var(--frame-width, 460px) !important;
+            min-width: 0 !important;
+            height: auto !important;
+            min-height: 0 !important;
+            aspect-ratio: auto !important;
+            margin: 28px auto 40px !important;
+            padding: 0 !important;
+            border: none !important;
+            background: transparent !important;
+            box-shadow: none !important;
+        }
+
+        body.crocs-page .case-content figure.compact-figure img {
+            display: block !important;
+            width: auto !important;
+            max-width: 100% !important;
+            height: auto !important;
+            max-height: var(--image-height, 380px) !important;
+            min-height: 0 !important;
+            aspect-ratio: auto !important;
+            object-fit: contain !important;
+            margin: 0 auto !important;
+            padding: 0 !important;
+            border: none !important;
+            border-radius: 0 !important;
+            background: transparent !important;
+        }
+
+        body.crocs-page .compact-figure figcaption {
+            text-align: center;
+            margin: 14px auto 0;
+            max-width: 400px;
+        }
+
+        body.crocs-page .crocs-logo-showcase {
+            width: 100% !important;
+            max-width: 560px !important;
+            min-height: 0 !important;
+            height: auto !important;
+            padding: 32px 24px !important;
+            margin: 32px auto !important;
+            gap: 24px !important;
+            aspect-ratio: auto !important;
+        }
+
+        body.crocs-page .crocs-logo-showcase img {
+            width: 65% !important;
+            max-width: 300px !important;
+            max-height: 120px !important;
+            height: auto !important;
+            object-fit: contain !important;
+        }
+
+
+        /* ========================================
+           SHARED EXPLORATORY GRAPHICS
+           ======================================== */
+
+        .crocs-page .crocs-brainstorm,
+        .crocs-page .crocs-word-collage {
+            --graphic-paper: #f7f6f2;
+            --graphic-forest: #21472c;
+            --graphic-green: #88c600;
+
+            display: block;
+            width: 100%;
+            max-width: 100%;
+            min-width: 0;
+            margin: 40px 0 48px !important;
+            padding: 0 !important;
+            background: transparent;
+            border: none;
+            border-radius: 0;
+            box-shadow: none;
+            overflow: hidden;
+        }
+
+        .crocs-graphic-label {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px 20px;
+            padding: 0 0 14px;
+            border-bottom: 1px solid #dcdcd5;
+            font-family: "Intel One Mono", monospace;
+            font-size: 10px;
+            font-weight: 400;
+            letter-spacing: .06em;
+            color: #777770;
+        }
+
+        .crocs-graphic-scroll {
+            width: 100%;
+            overflow-x: auto;
+            scrollbar-width: thin;
+        }
+
+        .crocs-brainstorm svg,
+        .crocs-word-collage svg {
+            display: block;
+            width: 100%;
+            height: auto;
+            margin: 24px auto;
+        }
+
+        .crocs-brainstorm figcaption,
+        .crocs-word-collage figcaption {
+            max-width: 650px;
+            margin: 12px 0 0 !important;
+            padding-top: 14px;
+            border-top: 1px solid #dcdcd5;
+            font-family: "Intel One Mono", monospace;
+            font-size: 11px;
+            line-height: 1.7;
+            color: #777770;
+        }
+
+
+        /* ========================================
+           A / ORGANIC BRAINSTORMING MAP
+           ======================================== */
+
+        .brainstorm-main-lines {
+            fill: none;
+            stroke: #75816e;
+            stroke-width: 1.6;
+            stroke-linecap: round;
+        }
+
+        .brainstorm-sub-lines {
+            fill: none;
+            stroke: #a4aa9c;
+            stroke-width: 1.1;
+            stroke-linecap: round;
+        }
+
+        .brainstorm-cross-lines {
+            fill: none;
+            stroke: #a4aa9c;
+            stroke-width: 1;
+            stroke-dasharray: 4 6;
+            opacity: .6;
+        }
+
+        .brainstorm-category {
+            font-family: "Instrument Serif", Georgia, serif;
+            font-size: 34px;
+            font-weight: 400;
+            font-style: italic;
+            fill: #21472c;
+            text-anchor: middle;
+            dominant-baseline: middle;
+            paint-order: stroke;
+            stroke: #f7f6f2;
+            stroke-width: 13px;
+            stroke-linejoin: round;
+        }
+
+        .brainstorm-keyword {
+            font-family: Inter, sans-serif;
+            font-size: 15px;
+            font-weight: 400;
+            fill: #62645d;
+            text-anchor: middle;
+            dominant-baseline: middle;
+            paint-order: stroke;
+            stroke: #f7f6f2;
+            stroke-width: 9px;
+            stroke-linejoin: round;
+        }
+
+        .brainstorm-highlight {
+            fill: none;
+            stroke: #88c600;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+
+        /* ========================================
+           B / TYPOGRAPHIC ASSOCIATION COLLAGE
+           ======================================== */
+
+        .collage-heavy {
+            font-family: "Archivo Black", Inter, sans-serif;
+            font-weight: 900;
+            fill: #21472c;
+        }
+
+        .collage-serif {
+            font-family: "Instrument Serif", Georgia, serif;
+            font-style: italic;
+            font-weight: 400;
+            fill: #21472c;
+        }
+
+        .collage-small {
+            font-family: Inter, sans-serif;
+            font-size: 17px;
+            font-weight: 400;
+            fill: #52604e;
+        }
+
+        .collage-connections {
+            fill: none;
+            stroke: #8b9c80;
+            stroke-width: 1.4;
+            stroke-dasharray: 4 6;
+            stroke-linecap: round;
+        }
+
+        .collage-highlight {
+            fill: none;
+            stroke: #88c600;
+            stroke-width: 2;
+            stroke-linecap: round;
+        }
+
+
+        /* ========================================
+           RESPONSIVE
+           ======================================== */
+
+        @media (max-width: 700px) {
+
+            .crocs-brainstorm svg,
+            .crocs-word-collage svg {
+                min-width: 650px;
+                margin: 20px 0;
+            }
+
+            .crocs-page .crocs-brainstorm,
+            .crocs-page .crocs-word-collage {
+                margin: 32px 0 40px !important;
+            }
+
+            .crocs-graphic-label {
+                font-size: 9px;
+            }
+
+            body.crocs-page .case-content figure.compact-figure {
+                width: 90% !important;
+            }
+
+            body.crocs-page .crocs-logo-showcase {
+                padding: 24px 16px !important;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body data-page="work" class="case-page crocs-page">
+
+    <div data-site-header></div>
+
+    <main class="case-study">
+
+
+        <!-- ========================================
+             PROJECT HEADER
+             ======================================== -->
+
+        <header class="case-header">
+
+            <a href="work.html" class="case-back">
+                ← Back to work
+            </a>
+
+            <div class="case-kicker">
+                004 / BRAND IDENTITY / 2025
+            </div>
+
+            <h1>Reimagining <em>Crocs.</em></h1>
+
+            <p class="case-headline">
+                Turning everyday comfort into a canvas
+                for individuality.
+            </p>
+
+            <p class="case-introduction">
+                A conceptual rebrand exploring how the
+                distinctive form of Crocs and its culture
+                of personalization can inform a more
+                expressive, adaptable visual identity.
+            </p>
+
+            <div class="case-tags">
+                <span>Brand Strategy</span>
+                <span>Visual Identity</span>
+                <span>Packaging Design</span>
+                <span>Art Direction</span>
+            </div>
+
+            <div class="case-details">
+
+                <div>
+                    <span class="case-label">PROJECT TYPE</span>
+                    <p>Unofficial conceptual rebrand</p>
+                </div>
+
+                <div>
+                    <span class="case-label">TIMELINE</span>
+                    <p>2025<br>Expanded in 2026</p>
+                </div>
+
+                <div>
+                    <span class="case-label">ROLE</span>
+                    <p>Brand Designer<br>Graphic Designer</p>
+                </div>
+
+                <div>
+                    <span class="case-label">TOOLS</span>
+                    <p>
+                        Adobe Illustrator<br>
+                        Adobe Photoshop<br>
+                        Figma
+                    </p>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- HERO -->
+
+        <figure class="case-hero crocs-hero">
+
+            <img
+                src="assets/images/work/crocs/hero.webp"
+                alt="Crocs conceptual visual identity">
+
+            <figcaption>
+                An independent exploration of the Crocs
+                visual identity and its potential applications.
+            </figcaption>
+
+        </figure>
+
+
+        <div class="case-layout">
+
+
+            <!-- STICKY SIDEBAR -->
+
+            <aside class="case-sidebar">
+
+                <nav aria-label="Case study contents">
+
+                    <p class="case-label">CONTENTS</p>
+
+                    <a href="#context">Brand context</a>
+                    <a href="#strategy">Brand strategy</a>
+                    <a href="#exploration">Visual exploration</a>
+                    <a href="#identity">Visual identity</a>
+                    <a href="#system">Design system</a>
+                    <a href="#campaigns">Campaign design</a>
+                    <a href="#applications">Brand applications</a>
+                    <a href="#reflection">Reflection</a>
+
+                </nav>
+
+            </aside>
+
+
+            <article class="case-content">
+
+
+                <!-- ========================================
+                     01 / BRAND CONTEXT
+                     ======================================== -->
+
+                <section class="case-section" id="context">
+
+                    <div class="case-section-label">
+                        01 / BRAND CONTEXT
+                    </div>
+
+                    <h2>
+                        From functional footwear
+                        to a cultural statement.
+                    </h2>
+
+                    <p>
+                        Crocs occupies a distinctive position
+                        in contemporary fashion. Once primarily
+                        associated with practicality and comfort,
+                        the shoe has become a platform for
+                        personalization, creative collaborations,
+                        and unconventional self-expression.
+                    </p>
+
+                    <p>
+                        I wanted to explore how its visual
+                        identity could better communicate this
+                        expressive side of the brand while
+                        preserving the familiarity and
+                        playfulness that make Crocs recognizable.
+                    </p>
+
+                    <div class="crocs-question">
+
+                        <span>DESIGN QUESTION</span>
+
+                        <h3>
+                            How might a visual identity
+                            reflect the individuality of
+                            the people who wear Crocs?
+                        </h3>
+
+                    </div>
+
+                    <div class="crocs-two-col">
+
+                        <div class="crocs-insight">
+
+                            <span>01 / PRESERVE</span>
+
+                            <h3>Product recognition</h3>
+
+                            <p>
+                                Maintain the distinctive
+                                physical characteristics
+                                associated with the shoe.
+                            </p>
+
+                        </div>
+
+                        <div class="crocs-insight">
+
+                            <span>02 / REIMAGINE</span>
+
+                            <h3>Creative expression</h3>
+
+                            <p>
+                                Develop an identity that
+                                accommodates different
+                                personalities, collections,
+                                and visual styles.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ========================================
+                     02 / BRAND STRATEGY
+                     ======================================== -->
+
+                <section class="case-section" id="strategy">
+
+                    <div class="case-section-label">
+                        02 / BRAND STRATEGY
+                    </div>
+
+                    <h2>Comfort without conformity.</h2>
+
+                    <p>
+                        The proposed identity positions Crocs
+                        as more than a functional shoe. It
+                        becomes an adaptable object through
+                        which individuals can express their
+                        personality, interests, and sense of style.
+                    </p>
+
+                    <div class="crocs-strategy-grid">
+
+                        <div>
+
+                            <span>01 / PURPOSE</span>
+
+                            <h3>Celebrate individuality.</h3>
+
+                            <p>
+                                Make self-expression accessible
+                                through everyday objects.
+                            </p>
+
+                        </div>
+
+                        <div>
+
+                            <span>02 / PERSONALITY</span>
+
+                            <h3>Unapologetically playful.</h3>
+
+                            <p>
+                                Expressive, approachable,
+                                unconventional, and confident.
+                            </p>
+
+                        </div>
+
+                        <div>
+
+                            <span>03 / AUDIENCE</span>
+
+                            <h3>The expressive individual.</h3>
+
+                            <p>
+                                Teens and young adults drawn
+                                to customization and personal style.
+                            </p>
+
+                        </div>
+
+                        <div>
+
+                            <span>04 / POSITIONING</span>
+
+                            <h3>Comfort meets creativity.</h3>
+
+                            <p>
+                                A familiar product with endless
+                                possibilities for expression.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="crocs-manifesto">
+
+                        <span>PROPOSED BRAND POSITIONING</span>
+
+                        <h3>
+                            One shape.<br>
+                            Endless personalities.
+                        </h3>
+
+                        <img
+                            src="assets/images/work/crocs/primary-logo.svg"
+                            alt="Redesigned Crocs wordmark">
+
+                    </div>
+
+                </section>
+
+
+                <!-- ========================================
+                     03 / VISUAL EXPLORATION
+                     ======================================== -->
+
+                <section class="case-section" id="exploration">
+
+                    <div class="case-section-label">
+                        03 / VISUAL EXPLORATION
+                    </div>
+
+                    <h2>
+                        Building an identity
+                        from the product itself.
+                    </h2>
+
+                    <p>
+                        My initial exploration began with
+                        mapping the physical, functional,
+                        and emotional associations of Crocs.
+                        I considered the relationship between
+                        its recognizable silhouette, comfort,
+                        color, and culture of customization.
+                    </p>
+
+
+                    <!-- ========================================
+                         A / ORGANIC BRAINSTORMING MAP
+                         ======================================== -->
+
+                    <figure class="crocs-brainstorm">
+
+                        <div class="crocs-graphic-label">
+                            <span>01 / BRAND ASSOCIATIONS</span>
+                            <span>EXPLORATORY MAPPING</span>
+                        </div>
+
+                        <div class="crocs-graphic-scroll">
+
+                            <svg
+                                viewBox="0 0 1000 640"
+                                xmlns="http://www.w3.org/2000/svg"
+                                role="img"
+                                aria-label="Exploratory Crocs brand association map">
+
+                                <!-- Main branches -->
+
+                                <g class="brainstorm-main-lines">
+
+                                    <path d="M420 280 Q330 190 260 170"/>
+                                    <path d="M580 280 Q670 160 750 145"/>
+                                    <path d="M410 345 Q270 350 190 420"/>
+                                    <path d="M590 345 Q720 350 810 420"/>
+                                    <path d="M500 380 Q460 450 490 515"/>
+
+                                </g>
+
+
+                                <!-- Secondary branches -->
+
+                                <g class="brainstorm-sub-lines">
+
+                                    <!-- Form -->
+
+                                    <path d="M260 170 Q190 75 95 65"/>
+                                    <path d="M260 170 Q250 80 295 45"/>
+                                    <path d="M260 170 Q145 160 65 195"/>
+                                    <path d="M260 170 Q330 95 410 100"/>
+                                    <path d="M260 170 Q185 235 105 270"/>
+
+                                    <!-- Individuality -->
+
+                                    <path d="M750 145 Q680 70 620 45"/>
+                                    <path d="M750 145 Q810 60 895 65"/>
+                                    <path d="M750 145 Q850 145 940 180"/>
+                                    <path d="M750 145 Q805 225 910 265"/>
+                                    <path d="M750 145 Q680 210 650 230"/>
+
+                                    <!-- Comfort -->
+
+                                    <path d="M190 420 Q110 350 55 350"/>
+                                    <path d="M190 420 Q100 440 65 490"/>
+                                    <path d="M190 420 Q150 515 125 560"/>
+                                    <path d="M190 420 Q240 510 285 575"/>
+                                    <path d="M190 420 Q280 420 330 455"/>
+
+                                    <!-- Color -->
+
+                                    <path d="M810 420 Q890 340 945 350"/>
+                                    <path d="M810 420 Q910 435 945 485"/>
+                                    <path d="M810 420 Q860 520 875 565"/>
+                                    <path d="M810 420 Q735 490 715 565"/>
+
+                                    <!-- Playfulness -->
+
+                                    <path d="M490 515 Q430 550 380 600"/>
+                                    <path d="M490 515 Q480 575 500 610"/>
+                                    <path d="M490 515 Q560 555 620 600"/>
+
+                                </g>
+
+
+                                <!-- Interrelated concepts -->
+
+                                <g class="brainstorm-cross-lines">
+
+                                    <path d="M295 45 Q450 5 620 45"/>
+                                    <path d="M105 270 Q35 305 55 350"/>
+                                    <path d="M910 265 Q980 290 945 350"/>
+                                    <path d="M285 575 Q330 620 380 600"/>
+                                    <path d="M620 600 Q670 620 715 565"/>
+                                    <path d="M410 100 Q500 150 650 230"/>
+
+                                </g>
+
+
+                                <!-- Organic central shape -->
+
+                                <path
+                                    d="M402 248
+                                       Q440 211 500 225
+                                       Q563 208 601 263
+                                       Q633 310 604 354
+                                       Q578 402 511 391
+                                       Q448 408 408 365
+                                       Q370 318 402 248Z"
+                                    fill="#d1ebaa"/>
+
+                                <image
+                                    href="assets/images/work/crocs/primary-logo.svg"
+                                    x="410"
+                                    y="265"
+                                    width="180"
+                                    height="90"
+                                    preserveAspectRatio="xMidYMid meet"/>
+
+
+                                <!-- Main category labels -->
+
+                                <g class="brainstorm-category">
+
+                                    <text x="260" y="170">form</text>
+
+                                    <text x="750" y="145">
+                                        individuality
+                                    </text>
+
+                                    <text x="190" y="420">
+                                        comfort
+                                    </text>
+
+                                    <text x="810" y="420">
+                                        color
+                                    </text>
+
+                                    <text x="490" y="515">
+                                        playfulness
+                                    </text>
+
+                                </g>
+
+
+                                <!-- Secondary associations -->
+
+                                <g class="brainstorm-keyword">
+
+                                    <!-- Form -->
+
+                                    <text x="95" y="65">rounded</text>
+                                    <text x="295" y="45">perforations</text>
+                                    <text x="65" y="195">chunky</text>
+                                    <text x="410" y="100">organic</text>
+                                    <text x="105" y="270">curvilinear</text>
+
+                                    <!-- Individuality -->
+
+                                    <text x="620" y="45">customization</text>
+                                    <text x="895" y="65">personal style</text>
+                                    <text x="940" y="180">Jibbitz</text>
+                                    <text x="910" y="265">collectibility</text>
+                                    <text x="650" y="230">creative freedom</text>
+
+                                    <!-- Comfort -->
+
+                                    <text x="55" y="350">casual</text>
+                                    <text x="65" y="490">softness</text>
+                                    <text x="125" y="560">durability</text>
+                                    <text x="285" y="575">everyday wear</text>
+                                    <text x="330" y="455">versatility</text>
+
+                                    <!-- Color -->
+
+                                    <text x="945" y="350">vibrant</text>
+                                    <text x="945" y="485">pastels</text>
+                                    <text x="875" y="565">contrast</text>
+                                    <text x="715" y="565">recognizable green</text>
+
+                                    <!-- Playfulness -->
+
+                                    <text x="380" y="600">unconventional</text>
+                                    <text x="500" y="610">bold</text>
+                                    <text x="620" y="600">expressive</text>
+
+                                </g>
+
+
+                                <!-- Sketchbook-style annotations -->
+
+                                <ellipse
+                                    cx="295"
+                                    cy="40"
+                                    rx="64"
+                                    ry="19"
+                                    transform="rotate(-5 295 40)"
+                                    class="brainstorm-highlight"/>
+
+                                <path
+                                    d="M674 162 Q750 180 826 162"
+                                    class="brainstorm-highlight"/>
+
+                                <path
+                                    d="M438 532 Q490 543 542 531"
+                                    class="brainstorm-highlight"/>
+
+                                <ellipse
+                                    cx="410"
+                                    cy="96"
+                                    rx="40"
+                                    ry="18"
+                                    transform="rotate(7 410 96)"
+                                    class="brainstorm-highlight"/>
+
+                            </svg>
+
+                        </div>
+
+                        <figcaption>
+                            Expanded reconstruction of my initial
+                            brand associations, exploring relationships
+                            between physical form, comfort, color,
+                            and individuality.
+                        </figcaption>
+
+                    </figure>
+
+
+                    <!-- TRANSITION TO TYPOGRAPHIC EXPLORATION -->
+
+                    <h3>From associations to visual expression</h3>
+
+                    <p>
+                        Beyond identifying the characteristics
+                        associated with Crocs, I explored how
+                        those qualities could be expressed visually.
+                        Scale, weight, irregularity, and contrast
+                        offered ways to communicate the brand's
+                        playful and unconventional personality.
+                    </p>
+
+
+                    <!-- ========================================
+                         B / TYPOGRAPHIC ASSOCIATION COLLAGE
+                         ======================================== -->
+
+                    <!-- TYPOGRAPHIC EXPLORATION -->
+
+                    <figure class="crocs-type-board">
+
+                        <div class="crocs-graphic-label">
+                            <span>02 / VISUAL INTERPRETATION</span>
+                            <span>TYPOGRAPHIC STUDIES</span>
+                        </div>
+
+                        <div class="type-board-grid">
+
+                            <!-- WEIGHT AND PROPORTION -->
+
+                            <div class="type-board-panel board-comfort">
+
+                                <span class="board-label">
+                                    01 / WEIGHT &amp; PROPORTION
+                                </span>
+
+                                <div class="board-content">
+
+                                    <div class="board-display">
+                                        Comfort.
+                                    </div>
+
+                                    <p>
+                                        Bold. Substantial. Approachable.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- ORGANIC FORM -->
+
+                            <div class="type-board-panel board-form">
+
+                                <span class="board-label">
+                                    02 / FORM
+                                </span>
+
+                                <div class="board-content">
+
+                                    <div class="board-display">
+                                        Organic<br>
+                                        forms.
+                                    </div>
+
+                                    <p>
+                                        Curves and irregularity
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- PERSONALITY -->
+
+                            <div class="type-board-panel board-play">
+
+                                <span class="board-label">
+                                    03 / PERSONALITY
+                                </span>
+
+                                <div class="board-content">
+
+                                    <div class="board-display">
+                                        Play.
+                                    </div>
+
+                                    <p>
+                                        Expressive and unconventional
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- INDIVIDUALITY -->
+
+                            <div class="type-board-panel board-expression">
+
+                                <span class="board-label">
+                                    04 / INDIVIDUALITY
+                                </span>
+
+                                <div class="board-content">
+
+                                    <div class="board-display">
+                                        One shape.<br>
+                                        <strong>Endless personalities.</strong>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- COLOR STUDY -->
+
+                        <div class="board-color-strip"
+                            aria-label="Proposed brand color palette">
+
+                            <div style="background:#88c600"></div>
+                            <div style="background:#21472c"></div>
+                            <div style="background:#d1ebaa"></div>
+                            <div style="background:#fffdf5"></div>
+                            <div style="background:#202020"></div>
+
+                        </div>
+
+                        <figcaption>
+                            A retrospective visual study exploring how
+                            typographic weight, proportion, form, and
+                            contrast can translate the brand's personality
+                            into a cohesive graphic language.
+                        </figcaption>
+
+                    </figure>
+
+
+
+                    <!-- PRODUCT ANALYSIS -->
+
+                    <h3>Extracting a visual vocabulary</h3>
+
+                    <p>
+                        Two product characteristics became
+                        particularly important to the redesign:
+                        the rounded contours of the shoe and
+                        its recognizable ventilation holes.
+                    </p>
+
+                    <div class="crocs-two-col">
+
+                        <figure class="crocs-feature">
+
+                            <img
+                                src="assets/images/work/crocs/research/product-features-curves.webp"
+                                alt="Rounded curves of Crocs footwear"
+                                loading="lazy">
+
+                            <figcaption>
+
+                                <strong>01 / Organic curves</strong>
+
+                                <span>
+                                    Soft, irregular forms that
+                                    communicate comfort and play.
+                                </span>
+
+                            </figcaption>
+
+                        </figure>
+
+                        <figure class="crocs-feature">
+
+                            <img
+                                src="assets/images/work/crocs/research/product-features-holes.webp"
+                                alt="Ventilation holes on Crocs footwear"
+                                loading="lazy">
+
+                            <figcaption>
+
+                                <strong>02 / Perforations</strong>
+
+                                <span>
+                                    A recognizable product detail
+                                    with potential as a graphic motif.
+                                </span>
+
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+
+                    <!-- LOGO DEVELOPMENT -->
+
+                    <h3>From observation to letterform</h3>
+
+                    <p>
+                        I experimented with different ways of
+                        incorporating these characteristics into
+                        the wordmark. Early iterations explored
+                        exaggerated perforations, irregular
+                        silhouettes, and organic letter structures.
+                        The final direction simplified these
+                        elements into a more cohesive form.
+                    </p>
+
+                    <figure
+                        class="compact-figure"
+                        style="--frame-width:460px; --image-height:300px;">
+
+                        <img
+                            src="assets/images/work/crocs/process/logo-iterations.webp"
+                            alt="Preliminary Crocs logo iterations"
+                            loading="lazy">
+
+                        <figcaption>
+                            Exploring the balance between
+                            product-inspired form and legibility.
+                        </figcaption>
+
+                    </figure>
+
+                </section>
+
+
+                <!-- ========================================
+                     04 / VISUAL IDENTITY
+                     ======================================== -->
+
+                <section class="case-section" id="identity">
+
+                    <div class="case-section-label">
+                        04 / VISUAL IDENTITY
+                    </div>
+
+                    <h2>An identity designed to adapt.</h2>
+
+                    <p>
+                        The redesigned wordmark translates
+                        the familiar curves of the shoe into
+                        expressive, organic letterforms.
+                        Perforations within the letter O
+                        reference the physical construction
+                        of the product.
+                    </p>
+
+
+                    <!-- PRIMARY WORDMARK -->
+
+                    <div class="crocs-logo-showcase">
+
+                        <span>PRIMARY WORDMARK</span>
+
+                        <img
+                            src="assets/images/work/crocs/primary-logo.svg"
+                            alt="Primary redesigned Crocs logo">
+
+                        <span>
+                            ORGANIC FORM / PRODUCT RECOGNITION
+                        </span>
+
+                    </div>
+
+
+                    <!-- CONSTRUCTION GRID -->
+
+                    <figure
+                        class="compact-figure"
+                        style="--frame-width:400px; --image-height:300px;">
+
+                        <img
+                            src="assets/images/work/crocs/process/final-logo-construction.webp"
+                            alt="Final Crocs logo construction grid"
+                            loading="lazy">
+
+                        <figcaption>
+                            Refining proportions, spacing,
+                            and relationships between
+                            individual letterforms.
+                        </figcaption>
+
+                    </figure>
+
+
+                    <!-- LOGO VARIATIONS -->
+
+                    <div class="crocs-variation-layout">
+
+                        <figure class="crocs-variation-figure">
+
+                            <div class="crocs-variation-crop">
+
+                                <img
+                                    src="assets/images/work/crocs/identity/logo-variation.webp"
+                                    alt="Experimental Crocs wordmark variations"
+                                    loading="lazy">
+
+                            </div>
+
+                            <figcaption>
+                                Expressive variations of the primary wordmark.
+                            </figcaption>
+
+                        </figure>
+
+                        <div class="crocs-variation-copy">
+
+                            <span class="case-label">
+                                IDENTITY / FLEXIBILITY
+                            </span>
+
+                            <h3>Flexible by design.</h3>
+
+                            <p>
+                                Rather than treating the logo as a fixed
+                                graphic, I explored how its underlying
+                                form could accommodate different textures,
+                                colors, and illustrative treatments.
+                            </p>
+
+                            <div class="crocs-variation-note">
+
+                                <h4>One form, multiple personalities.</h4>
+
+                                <p>
+                                    Each variation retains the recognizable
+                                    organic letterforms while introducing
+                                    a distinct visual character, reflecting
+                                    the brand's culture of customization
+                                    and individuality.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+</div>
+                <!-- ========================================
+                     05 / DESIGN SYSTEM
+                     ======================================== -->
+
+                <section class="case-section" id="system">
+
+                    <div class="case-section-label">
+                        05 / DESIGN SYSTEM
+                    </div>
+
+                    <h2>
+                        A consistent foundation.
+                        Room for expression.
+                    </h2>
+
+                    <p>
+                        The expanded identity uses a recognizable
+                        core palette, bold supporting typography,
+                        and modular circular graphics. These
+                        elements provide a consistent foundation
+                        while allowing individual campaigns to
+                        introduce their own visual personalities.
+                    </p>
+
+
+                    <!-- COLOR PALETTE -->
+
+                    <h3>Core color palette</h3>
+
+                    <div class="crocs-palette">
+
+                        <button
+                            type="button"
+                            class="crocs-swatch"
+                            data-color="#88C600"
+                            style="--swatch:#88C600;--ink:#21472C">
+
+                            <span class="swatch-name">Croc Green</span>
+                            <span>#88C600</span>
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="crocs-swatch"
+                            data-color="#21472C"
+                            style="--swatch:#21472C;--ink:#D1EBAA">
+
+                            <span class="swatch-name">Forest</span>
+                            <span>#21472C</span>
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="crocs-swatch"
+                            data-color="#D1EBAA"
+                            style="--swatch:#D1EBAA;--ink:#21472C">
+
+                            <span class="swatch-name">Soft Lime</span>
+                            <span>#D1EBAA</span>
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="crocs-swatch"
+                            data-color="#FFFDF5"
+                            style="--swatch:#FFFDF5;--ink:#21472C">
+
+                            <span class="swatch-name">Cream</span>
+                            <span>#FFFDF5</span>
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="crocs-swatch"
+                            data-color="#202020"
+                            style="--swatch:#202020;--ink:#FFFFFF">
+
+                            <span class="swatch-name">Ink</span>
+                            <span>#202020</span>
+
+                        </button>
+
+                    </div>
+
+                    <p
+                        class="crocs-small-note"
+                        id="crocs-color-status"
+                        aria-live="polite">
+
+                        Click any swatch to copy its HEX code.
+
+                    </p>
+
+
+                    <!-- TYPOGRAPHY -->
+
+                    <h3>Supporting typography</h3>
+
+                    <div class="crocs-type-system">
+
+                        <div class="crocs-type-display">
+
+                            <span>DISPLAY / ARCHIVO BLACK</span>
+
+                            <h4>
+                                Made to<br>
+                                stand out.
+                            </h4>
+
+                            <div class="crocs-alphabet">
+
+                                ABCDEFGHIJKLM<br>
+                                NOPQRSTUVWXYZ<br>
+                                0123456789
+
+                            </div>
+
+                        </div>
+
+                        <div class="crocs-type-body">
+
+                            <span>BODY / INTER</span>
+
+                            <h4>Comfort meets creativity.</h4>
+
+                            <p>
+                                A clean supporting typeface
+                                balances the expressive
+                                wordmark and provides clarity
+                                across functional communication.
+                            </p>
+
+                            <div class="crocs-alphabet">
+
+                                Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk
+                                Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu
+                                Vv Ww Xx Yy Zz
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- GRAPHIC LANGUAGE -->
+
+                    <h3>Graphic language</h3>
+
+                    <p>
+                        Circular perforations become a modular
+                        graphic element that can be repeated,
+                        enlarged, cropped, and rearranged across
+                        different brand applications.
+                    </p>
+
+                    <div class="crocs-pattern-grid">
+
+                        <div class="crocs-pattern pattern-one">
+                            <span>01 / REPETITION</span>
+                        </div>
+
+                        <div class="crocs-pattern pattern-two">
+                            <span>02 / SCALE</span>
+                        </div>
+
+                        <div class="crocs-pattern pattern-three">
+                            <span>03 / CROPPING</span>
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ========================================
+                     06 / CAMPAIGN DESIGN
+                     ======================================== -->
+
+                <section class="case-section" id="campaigns">
+
+                    <div class="case-section-label">
+                        06 / CAMPAIGN DESIGN
+                    </div>
+
+                    <h2>Find your fun.</h2>
+
+                    <p>
+                        Three special-edition concepts explore
+                        how the identity can adapt to different
+                        visual worlds. Each collection introduces
+                        a distinct combination of color, texture,
+                        typography, and product graphics while
+                        retaining the redesigned wordmark.
+                    </p>
+
+
+                    <!-- SUMMER COLLECTION -->
+
+                    <div class="crocs-campaign">
+
+                        <div class="crocs-campaign-heading summer">
+
+                            <span>COLLECTION 01</span>
+
+                            <h3>Poolside.</h3>
+
+                            <p>
+                                Tropical graphics, summer
+                                nostalgia, and vibrant color.
+                            </p>
+
+                        </div>
+
+                        <div class="crocs-campaign-pair">
+
+                            <figure>
+
+                                <img
+                                    src="assets/images/work/crocs/campaigns/summer-poster.webp"
+                                    alt="Summer Crocs campaign poster"
+                                    loading="lazy">
+
+                                <figcaption>
+                                    Campaign poster
+                                </figcaption>
+
+                            </figure>
+
+                            <figure>
+
+                                <img
+                                    src="assets/images/work/crocs/campaigns/summer-packaging.webp"
+                                    alt="Summer Crocs packaging mockup"
+                                    loading="lazy">
+
+                                <figcaption>
+                                    Product and packaging
+                                </figcaption>
+
+                            </figure>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- MAD COLLECTION -->
+
+                    <div class="crocs-campaign">
+
+                        <div class="crocs-campaign-heading mad">
+
+                            <span>COLLECTION 02</span>
+
+                            <h3>Mad for it.</h3>
+
+                            <p>
+                                Eccentricity, fantasy,
+                                and expressive textures.
+                            </p>
+
+                        </div>
+
+                        <div class="crocs-campaign-pair">
+
+                            <figure>
+
+                                <img
+                                    src="assets/images/work/crocs/campaigns/mad-poster.webp"
+                                    alt="Cheshire Cat inspired Crocs campaign poster"
+                                    loading="lazy">
+
+                                <figcaption>
+                                    Campaign poster
+                                </figcaption>
+
+                            </figure>
+
+                            <figure>
+
+                                <img
+                                    src="assets/images/work/crocs/campaigns/mad-packaging.webp"
+                                    alt="Pink and purple Crocs packaging"
+                                    loading="lazy">
+
+                                <figcaption>
+                                    Product and packaging
+                                </figcaption>
+
+                            </figure>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CLOUDS COLLECTION -->
+
+                    <div class="crocs-campaign">
+
+                        <div class="crocs-campaign-heading clouds">
+
+                            <span>COLLECTION 03</span>
+
+                            <h3>Daydream.</h3>
+
+                            <p>
+                                Imagination, softness,
+                                and everyday escapism.
+                            </p>
+
+                        </div>
+
+                        <div class="crocs-campaign-pair">
+
+                            <figure>
+
+                                <img
+                                    src="assets/images/work/crocs/campaigns/clouds-poster.webp"
+                                    alt="Cloud inspired Crocs campaign poster"
+                                    loading="lazy">
+
+                                <figcaption>
+                                    Campaign poster
+                                </figcaption>
+
+                            </figure>
+
+                            <figure>
+
+                                <img
+                                    src="assets/images/work/crocs/campaigns/clouds-packaging.webp"
+                                    alt="Cloud patterned Crocs packaging"
+                                    loading="lazy">
+
+                                <figcaption>
+                                    Product and packaging
+                                </figcaption>
+
+                            </figure>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ========================================
+                     07 / BRAND APPLICATIONS
+                     ======================================== -->
+
+                <section class="case-section" id="applications">
+
+                    <div class="case-section-label">
+                        07 / BRAND APPLICATIONS
+                    </div>
+
+                    <h2>Beyond the wordmark.</h2>
+
+                    <p>
+                        To explore how the identity might
+                        function beyond individual graphics,
+                        I applied the visual system to
+                        conceptual retail environments and
+                        large-scale outdoor advertising.
+                    </p>
+
+
+                    <!-- BILLBOARDS -->
+
+                    <h3>Out-of-home advertising</h3>
+
+                    <p>
+                        The billboard applications explore
+                        how the brand can communicate through
+                        bold messaging, simplified compositions,
+                        and recognizable graphic elements
+                        at an architectural scale.
+                    </p>
+
+                    <figure class="case-media crocs-billboard">
+
+                        <img
+                            src="assets/images/work/crocs/applications/billboard1.png"
+                            alt="First Crocs outdoor billboard concept"
+                            loading="lazy">
+
+                        <figcaption>
+                            01 / Outdoor campaign application
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="case-media crocs-billboard">
+
+                        <img
+                            src="assets/images/work/crocs/applications/billboard2.png"
+                            alt="Second Crocs outdoor billboard concept"
+                            loading="lazy">
+
+                        <figcaption>
+                            02 / Outdoor campaign application
+                        </figcaption>
+
+                    </figure>
+
+
+                    <!-- RETAIL -->
+
+                    <h3>Retail experience</h3>
+
+                    <p>
+                        The retail concept brings the identity
+                        into a physical environment through
+                        signage, campaign imagery, product
+                        displays, and color accents.
+                    </p>
+
+                    <figure class="case-media">
+
+                        <img
+                            src="assets/images/work/crocs/applications/retail.webp"
+                            alt="Conceptual Crocs retail interior"
+                            loading="lazy">
+
+                        <figcaption>
+                            Conceptual storefront and
+                            retail identity application.
+                        </figcaption>
+
+                    </figure>
+
+                </section>
+
+
+                <!-- ========================================
+                     08 / REFLECTION
+                     ======================================== -->
+
+                <section class="case-section" id="reflection">
+
+                    <div class="case-section-label">
+                        08 / REFLECTION
+                    </div>
+
+                    <h2>
+                        Designing a system,
+                        not just a logo.
+                    </h2>
+
+                    <p>
+                        This project challenged me to consider
+                        how a brand's physical product can
+                        become the foundation for its visual
+                        identity. The challenge was not simply
+                        to create a more expressive logo,
+                        but to develop a recognizable language
+                        that could adapt across different
+                        contexts.
+                    </p>
+
+                    <p>
+                        Revisiting the project in 2026 gave me
+                        an opportunity to extend the original
+                        identity into a more systematic
+                        exploration of typography, graphic
+                        elements, and outdoor advertising.
+                    </p>
+
+                    <p>
+                        Moving forward, I would further explore
+                        accessibility, small-scale logo
+                        legibility, digital applications, and
+                        audience feedback to evaluate how
+                        effectively the identity communicates
+                        its intended positioning.
+                    </p>
+
+                    <div class="crocs-closing">
+
+                        <img
+                            src="assets/images/work/crocs/primary-logo.svg"
+                            alt="Redesigned Crocs logo">
+
+                        <span>
+                            COMFORT WITHOUT CONFORMITY.
+                        </span>
+
+                    </div>
+
+                    <p class="crocs-disclaimer">
+                        This is an independent conceptual
+                        design project and is not affiliated
+                        with or commissioned by Crocs.
+                    </p>
+
+                    <a href="work.html" class="case-back">
+                        ← Back to selected work
+                    </a>
+
+                </section>
+
+            </article>
+
+        </div>
+
+    </main>
+
+
+    <!-- SHARED FOOTER -->
+
+    <div data-site-footer></div>
+
+
+    <!-- ========================================
+         SCRIPTS
+         ======================================== -->
+
+    <script src="assets/js/site.js?v=20261222"></script>
+    <script src="assets/js/case-study.js"></script>
+
+    <script>
+
+        document.querySelectorAll(".crocs-swatch")
+            .forEach(swatch => {
+
+                swatch.addEventListener("click", async () => {
+
+                    const color = swatch.dataset.color;
+
+                    const status = document.getElementById(
+                        "crocs-color-status"
+                    );
+
+                    try {
+
+                        await navigator.clipboard.writeText(color);
+
+                        status.textContent = color + " copied!";
+
+                    } catch {
+
+                        status.textContent = "HEX code: " + color;
+
+                    }
+
+                });
+
+            });
+
+    </script>
+
+</body>
+
+</html>
